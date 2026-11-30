@@ -1,0 +1,11 @@
+机械与生物音效 / 2026-11-26
+
+以下均为本项目原创程序合成，没有提取《求生之路》或其他游戏录音/素材。参考仅是低沉连续机械运转、自然短促击发的声音方向。
+
+ink-saw-loop.wav：1.5秒闭合连续电机循环，32000Hz/16-bit/stereo。低频电机基音、柔和齿轮谐波与少量机械气流；循环本体不带淡入淡出。WeaponAudio通过Web Audio音量和转速ramp实现起转约0.11–0.18秒、停转约0.18秒，不再每次命中播放刀切声。
+ink-enemy-shot.wav：0.145秒，卡扣接触、低沉闷击和气流，不使用8-bit方波或电子激光扫频。
+ink-enemy-spit.wav：0.21秒，轻柔有机气泡与吐气声，用于生物喷孢。
+
+代码事件：enemyGun / enemySpit 与玩家 gun 分开。sample池与MusicDirector API保留。
+父调用：每帧 audio.updateWorld(world, active(), dt)，仅持续旋转攻击时播放锯片循环，松开/换武器/暂停/离开/死亡会平滑停转。
+源码：work/compose_mechanical_sfx.py。

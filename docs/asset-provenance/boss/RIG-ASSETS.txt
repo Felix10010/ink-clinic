@@ -1,0 +1,11 @@
+工厂机甲正式骨架素材 / 2026-11-29
+
+factory-rig-parts-v2.png：4列×4行，独立绘制16个可绑定部件；不再从整体参考图裁剪肢体。
+按行：torso,pelvis,upper_chain,fore_chain / upper_hand,fore_hand,palm_open,palm_closed / thigh_l,shin_l,foot_l,thigh_r / shin_r,foot_r,wing_l,wing_r。
+factory-rig-attachments-v2.png：4列×2行，独立链节、末端刃、链刃腕套、肩断口、髋断口、翼断口、线缆、焦黑残件。
+
+生成方式：内置 imagegen；整体参考图仅作为设计参考。原青色六边形标识保留。
+图集按alpha可见轮廓裁取；关节姿态、固定骨长、IK与链节连接来自factory-rig.js，不使用整体参考图的多边形裁片。
+每类动作可烘焙61个有效采样姿态（不是61张人工绘画图片）；运行时连续采样。
+
+更新：四肢装甲加宽，躯干保持188×156；正常闭拳，抓取伸手时张手。髋后框/腿甲/髋前护板分层；提示词见RIG-PROMPTS-v2.txt。

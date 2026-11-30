@@ -1,0 +1,210 @@
+{
+  "date": "2026-11-30",
+  "revision": "sewer-ep15-derivative-v2",
+  "title": "执此剑者 · 深渠二阶段处理版",
+  "officialTitle": "执此剑者",
+  "officialCid": "232245",
+  "officialPage": "http[local source path omitted]",
+  "officialMetadata": "http[local source path omitted]",
+  "originalComposition": false,
+  "derivativeRecording": true,
+  "input": "assets/audio/ink-sewer-ep15-loop-v1.wav",
+  "inputSha256": "6e675b113aa823aaaa4cfd04d01652e9de12c70bdb8c84bdaaf6eb4be614c2df",
+  "officialSourceSha256": "ccacb8d25368aed0373c9517f0f401c04e18b7e2ef986e0477a06a2da13a356d",
+  "sourceStart": 1.3547083333333334,
+  "sourceEnd": 28.783270833333333,
+  "requestedSpeed": 0.97,
+  "actualSpeed": 0.9699997789713326,
+  "estimatedBpm": 135.79996905598657,
+  "semitoneShift": -0.527324115921251,
+  "beats": 64,
+  "bars": 16,
+  "processing": {
+    "method": "periodic linear resampling, periodic IIR darkening/notch, short cross-channel early reflections, sparse original resonant accents",
+    "filters": [
+      {
+        "type": "highpass",
+        "frequency": 64,
+        "q": 0.7071067811865476
+      },
+      {
+        "type": "lowpass",
+        "frequency": 5600,
+        "q": 0.7071067811865476
+      },
+      {
+        "type": "peaking",
+        "frequency": 3100,
+        "q": 0.86,
+        "gainDb": -4.5
+      }
+    ],
+    "filterWarmupPeriods": 2,
+    "earlyReflections": [
+      {
+        "seconds": 0.027,
+        "gain": 0.055,
+        "cross": true
+      },
+      {
+        "seconds": 0.049,
+        "gain": 0.035,
+        "cross": false
+      },
+      {
+        "seconds": 0.083,
+        "gain": 0.024,
+        "cross": true
+      }
+    ],
+    "outputGain": 0.94,
+    "originalAccents": [
+      {
+        "beat": 4,
+        "seconds": 1.7673046875,
+        "duration": 0.28,
+        "gain": 0.016,
+        "pan": -0.25,
+        "low": true
+      },
+      {
+        "beat": 20,
+        "seconds": 8.8365234375,
+        "duration": 0.28,
+        "gain": 0.016,
+        "pan": 0.3,
+        "low": true
+      },
+      {
+        "beat": 36,
+        "seconds": 15.9057421875,
+        "duration": 0.28,
+        "gain": 0.016,
+        "pan": 0.3,
+        "low": true
+      },
+      {
+        "beat": 52,
+        "seconds": 22.9749609375,
+        "duration": 0.28,
+        "gain": 0.016,
+        "pan": -0.25,
+        "low": true
+      },
+      {
+        "beat": 7.5,
+        "seconds": 3.3136962890625,
+        "duration": 0.24,
+        "gain": 0.01,
+        "pan": -0.55,
+        "low": false
+      },
+      {
+        "beat": 15.5,
+        "seconds": 6.8483056640625,
+        "duration": 0.24,
+        "gain": 0.01,
+        "pan": 0.55,
+        "low": false
+      },
+      {
+        "beat": 23.5,
+        "seconds": 10.3829150390625,
+        "duration": 0.24,
+        "gain": 0.01,
+        "pan": -0.55,
+        "low": false
+      },
+      {
+        "beat": 31.5,
+        "seconds": 13.9175244140625,
+        "duration": 0.24,
+        "gain": 0.01,
+        "pan": 0.55,
+        "low": false
+      },
+      {
+        "beat": 39.5,
+        "seconds": 17.4521337890625,
+        "duration": 0.24,
+        "gain": 0.01,
+        "pan": -0.55,
+        "low": false
+      },
+      {
+        "beat": 47.5,
+        "seconds": 20.9867431640625,
+        "duration": 0.24,
+        "gain": 0.01,
+        "pan": 0.55,
+        "low": false
+      },
+      {
+        "beat": 55.5,
+        "seconds": 24.5213525390625,
+        "duration": 0.24,
+        "gain": 0.01,
+        "pan": -0.55,
+        "low": false
+      },
+      {
+        "beat": 63.5,
+        "seconds": 28.0559619140625,
+        "duration": 0.24,
+        "gain": 0.01,
+        "pan": 0.55,
+        "low": false
+      }
+    ],
+    "accentPeak": 0.008817701481990545,
+    "accentRms": 0.00039714151480321785,
+    "additionalBroadbandNoise": false,
+    "sourceBaseLoopSpliceSeconds": 0.06,
+    "newBoundarySpliceSeconds": 0,
+    "masterFade": false,
+    "insertedSilence": false
+  },
+  "runtime": {
+    "file": "ink-sewer-ep15-remix-v2.wav",
+    "seconds": 28.276875,
+    "sampleRate": 48000,
+    "channels": 2,
+    "bits": 16,
+    "samples": 1357290,
+    "peak": 0.8715933559987235,
+    "rms": 0.15736898941597582,
+    "clippedSamples": 0,
+    "seamStep": [
+      -0.006552725386008915,
+      0.0010882113198818627
+    ],
+    "sha256": "c58f8e08f028014b55516cab54067dc75877d1c51ac422ade1d1da53016195c1",
+    "flareBakedIn": false,
+    "otherBgmBakedIn": false
+  },
+  "preview": {
+    "file": "ink-sewer-phase2-remix-preview-v2.wav",
+    "seconds": 16,
+    "sampleRate": 48000,
+    "channels": 2,
+    "bits": 16,
+    "samples": 768000,
+    "peak": 0.8726454495045828,
+    "rms": 0.16129384732024782,
+    "clippedSamples": 0,
+    "seamStep": [
+      0,
+      0
+    ],
+    "sha256": "2e7fea116d6355ea3c595733f62b5466dc580c584f9fd6e38f2292b1857260f7",
+    "previewOnlyFades": {
+      "startSeconds": 0.025,
+      "endSeconds": 0.1
+    },
+    "flareMix": 0.035,
+    "otherBgmBakedIn": false
+  },
+  "recommendedRuntimeGain": 0.035,
+  "sourceRights": "Official MSR / Hypergryph recording. This is a derivative edit with small original accent additions, not a new original composition or a license grant. Keep attribution and obtain publication permission.",
+  "generator": "work/prepare_ep15_sewer_remix.mjs"
+}

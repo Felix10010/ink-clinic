@@ -1,0 +1,37 @@
+2026-11-30 · Main weapon attack sound replacement
+
+All files are original procedural stereo 48 kHz / 16-bit PCM WAV effects.
+No other game's recording or sample is embedded. No BGM was modified.
+Generator: work/compose_weapon_attacks_v2.mjs
+
+Runtime attack mappings (dist/audio.js):
+needle -> ink-gun-needle-v2.wav : short pneumatic snap and dry bolt return
+rail   -> ink-gun-rail-v2.wav   : low pressure and a damped metal receiver
+cinder -> ink-gun-cinder-v2.wav : warm broad gas bloom with short grit
+ghost  -> ink-gun-ghost-v2.wav  : muffled piston/cavity and soft mechanism
+sword combo 1/2/3 -> ink-sword-swing-1/2/3-v2.wav : light / light / heavier air cuts
+hammer charge / normal / heavy / full -> matching ink-hammer-*-v2.wav
+throw / catch -> ink-throw-release-v2.wav / ink-throw-catch-v2.wav
+rocket-launch / rocket-impact -> ink-rocket-launch.wav / ink-rocket-impact.wav
+clash and foresight now layer original impact and air-cut WAVs, without the old
+laserSmall or retro impact event overlay. Elemental hit material routing remains.
+
+Design uses filtered noise, low/mid pressure, short damped inharmonic body modes
+and sparse settling debris. It avoids square waves, bit reduction, fixed-pitch
+laser notes, reward pings and pitched sweeps. Swings on a miss contain air and
+mechanism; target impacts remain separate. Firearms stay below material hits in
+the runtime mix. The approved continuous saw loop remains, with gain .38 -> .29.
+
+ink-weapons-preview-v2.wav (8.28 seconds) plays, with quiet gaps:
+needle, rail, cinder, ghost, sword light/light/heavy, full hammer, throw, rocket
+launch, rocket impact. The separate ink-impact-preview.wav covers target impacts.
+
+Reference direction is the user's Pass the Fear request; official reference URLs
+and the exact audition limitation are recorded in IMPACTS-HORDE-SOURCE.txt. This
+is an original interpretation rather than a claim of an isolated A/B match.
+
+Pause integration:
+WeaponAudio.updateWorld(world,inputActive,dt,simulationActive=inputActive)
+uses inputActive for the saw and simulationActive for horde cinematic audio.
+The app must pass actual simulation permission, so intro/extraction locks do not
+silence their sounds while actual pause and tab hiding still pause them.

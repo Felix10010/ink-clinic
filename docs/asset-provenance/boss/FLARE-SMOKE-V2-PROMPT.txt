@@ -1,0 +1,17 @@
+2026-11-30 · Built-in imagegen · smoke flare animation
+Saved runtime file: dist/assets/boss/sewer-flare-smoke-v2.png
+Generated source: [local source path omitted]
+1776 x 888 RGBA; four columns, two rows; eight aligned square frames.
+
+Production prompt specification:
+Draw an eight-frame transparent pixel-art sprite atlas for a roadside red smoke
+flare, four columns and two rows. Preserve one small red cylindrical canister
+at the identical lower anchor in every cell. Frame 0: unlit canister. Frames
+1–3: increasingly visible dusty red/grey smoke. Frames 4–7: a gently billowing
+loop of red-grey smoke drifting upward. Match this project's pixel-painted
+sewer atmosphere. Use smoke, not fire: no yellow flame, flame core, fireball,
+embers or spark shower. Transparent background, no labels or UI.
+
+Reference direction: The Long Dark's handheld roadside flare concept only;
+no game image or sound was copied. The project's original synthesized flare
+hiss remains an independent sound layer, not part of the music WAV.

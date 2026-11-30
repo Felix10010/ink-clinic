@@ -1,0 +1,45 @@
+2026-11-30 · Original impact and sewer-horde effects
+
+All new WAV files in this set are original procedural Foley-style synthesis.
+No recordings, soundtrack, isolated effects or other game assets were sampled.
+Source generator: work/compose_impacts_horde.mjs
+Format: stereo 48 kHz, 16-bit PCM WAV, smoothly bounded one-shots, no clipping.
+
+Reference direction requested by the user: Pass the Fear combat impacts.
+Official reference pages found during research:
+http[local source path omitted]
+http[local source path omitted]
+http[local source path omitted]
+These links establish the visual/gameplay reference. This task did not obtain an
+isolated audible reference impact for an A/B audition; the new files should be
+judged by their supplied preview rather than described as an exact sound match.
+
+Impact design:
+- Removed effect-based use of laserRetro_000.ogg / computerNoise_000.ogg from hit.
+- flesh-1..3: low/mid compressed body noise, dry short contact and tiny crumbles.
+- metal-1..3: noise contact, damped inharmonic housing modes and sparse fragments.
+- body-1..2: cloth/leather/solid-body fallback where target material is unknown.
+- critical: deeper body/compression tail; critical+hit in the same frame plays once.
+- player-hurt: separate dull injury sound; not the outgoing bullet-impact sound.
+- electric/protocol: short nonpitched contact noise for legacy elemental events.
+- No bit crushing, square-wave oscillators, pitch dives, reward pings or laser chirps.
+- Runtime impact voice limiting is shared across material variants; gunfire unchanged.
+- payload.lastImpact or payload can provide material, tags, critical and damage.
+
+Impact preview order (ink-impact-preview.wav, 3.685 seconds):
+generic body, flesh, metal, critical, player hurt. Short silence separates examples.
+
+Horde cues:
+ink-sewer-collapse.wav     3.20 s  layered fracture/slab/grit plus falling-room tail
+ink-sewer-flare-ignite.wav 0.95 s  flint scrape and hot ignition
+ink-sewer-flare-loop.wav   4.00 s  low-volume periodic coloured-noise flame bed
+ink-horde-wave.wav         1.25 s  distant nonpitched organic/room surge
+ink-horde-land.wav         0.44 s  soft heavy body/concrete landing
+ink-evac-aircraft.wav      4.80 s  approach to 1.4, hover to 2.2, departure to 4.8
+ink-evac-latch.wav         0.60 s  physical cabin latch at completion
+
+The flare loop uses exact integer loop-bin frequencies so its waveform and slope
+continue across the seam; it is not repeatedly restarting an ignition effect.
+Intro collapse and extraction audio follow horde.timer, pausing and seeking with
+simulation time. Flame pauses with the game, stops on leaving the room/death/end.
+The three combat/rest/factory music transports were not changed.

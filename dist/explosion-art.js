@@ -1,0 +1,4 @@
+export const EXPLOSION_ASSET='assets/boss/factory-explosion-frames-v1.png';
+let image=null,prepared=null;
+export function preloadExplosionArt(){if(prepared)return prepared;prepared=new Promise((resolve,reject)=>{const im=new Image(),timer=setTimeout(()=>reject(Error('爆炸关键帧读取超时')),15000);im.onload=()=>{clearTimeout(timer);image=im;resolve(im);};im.onerror=()=>{clearTimeout(timer);reject(Error('爆炸关键帧读取失败'));};im.src=EXPLOSION_ASSET;}).catch(error=>{prepared=null;throw error;});return prepared;}
+export function drawPixelExplosion(c,{x,y,age=0,life=.72,size=64,alpha=1}={}){if(!image||age<0||age>=life)return false;const index=Math.min(7,Math.floor(age/life*8)),cw=image.naturalWidth/4,ch=image.naturalHeight/2;c.save();c.imageSmoothingEnabled=false;c.globalAlpha*=alpha;c.drawImage(image,index%4*cw,Math.floor(index/4)*ch,cw,ch,Math.round(x-size/2),Math.round(y-size/2),size,size);c.restore();return true;}

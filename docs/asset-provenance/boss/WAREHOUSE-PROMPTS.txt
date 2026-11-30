@@ -1,0 +1,26 @@
+2026-11-29 · Built-in image_gen tool, imagegen skill. No external game texture extracted.
+Complete intact room: factory-warehouse-intact-v1.png
+Roof-torn variant: factory-warehouse-torn-v1.png
+Both generated PNG dimensions: 1448 × 1086, exactly 4:3.
+Runtime mapping: uniform scale to 1200 × 900, no aspect-ratio stretch.
+The two images share their ground-plane layout and black northern service doorway.
+
+Intact original:
+[local source path omitted]
+
+Roof-torn original:
+[local source path omitted]
+
+INITIAL GENERATION PROMPT:
+Use case: stylized-concept. Asset type: one complete production background for a top-down pixel-art action game, NOT a tile sheet. Create ONE coherent rectangular warehouse INTERIOR as a single finished drawing. Exact canvas aspect ratio 4:3 landscape (1536 x 1152 pixels). Camera: elevated near-orthographic 3/4 top-down view, with a shallow visible north-wall elevation and no horizon or external facade. The whole room maps to a game arena 1200 x 900. Central 85% is largely empty playable dark slate-blue concrete floor with subtle small pixel wear, faint non-uniform slab joints and understated drainage strips; keep routes visually clear. All storage shelving, small cargo stacks, ventilation and structural steel columns belong to the narrow NONPLAYABLE perimeter, no solid painted obstacle on the middle floor. North wall is one continuous steel warehouse wall with a few individually designed bays and beams, not repeated pasted identical buildings. A large PLAIN OPEN BLACK service doorway is centered on the TOP edge, occupying approximately x=400..800 and y=0..180 in the 1200x900 room coordinates; its interior is pure black, no robot, no machinery, no light, no rubble. Its frame is restrained dark iron, since a game sprite will overlay it. Left/right walls and the lower foreground wall form the same warehouse structure, with consistent perspective, believable contiguous joins and common lighting. Muted deep navy/charcoal floor, worn neutral grey steel walls, warm amber warehouse worklights, a few small subdued teal indicators. Entire scene reads unmistakably indoors under a warehouse roof, not a city or outside courtyard. Pixel-art medium: deliberately crisp stepped edges, small-color clusters, restrained 16-bit industrial game palette, clean low-resolution details, no smooth painted gradients, no 3D render, no vector geometry. Low contrast floor preserves visibility of game characters. Opaque full canvas background. No text, no logos, no labels, no UI, no characters, no robots, no guns, no four barracks, no robot corpse cover, no assembly line, no mechanical arms, no hanging conveyor, no grass, no trees, no sky, no huge symbols on the floor, no collage, no decorative door debris.
+
+ROOF-TORN EDIT PROMPT (intact original used as referenced image):
+Use case: precise-object-edit. Edit this exact pixel-art warehouse background to make its AFTER-BOSS-ENTRY roof-ripped-open state. Preserve the exact camera, canvas size and 4:3 aspect ratio, room dimensions, doorway position, black doorway opening, ground-plane perspective, all central concrete floor slab joints and wear, and almost all floor pixels. This must be clearly the same room. Change only the upper perimeter structure: the roof/ceiling edge has been violently peeled upward and away, leaving broken steel roof rafters, torn sheet-metal margins, bent ceiling brackets, and loose hanging electrical cables along the TOP and upper left/right edges. Introduce narrow glimpses of cold pale outside daylight through gaps ABOVE the walls, not a full outdoor scene. A few upper wall lamps are broken; slight cool daylight replaces some warm lighting, still dim enough for combat visibility. Side shelves remain at their same locations; one or two can be slightly leaning but do not fall into the playable floor. Keep the black north service doorway in the same exact rectangle and leave it black so the game can overlay its boss. Keep the lower foreground wall and all floor boundaries in place. The center remains completely open, with no new rubble piles, no new obstacles, no new props, no giant roof piece covering the ground. Painted pixel-art stepped edges and original slate/iron/amber/teal palette must remain coherent with the input. Do not redraw an unrelated room, do not crop, zoom, stretch or change floor layout, do not add robots, people, mechanical arms, text, UI or logos.
+
+Integration contract:
+preloadFactoryWarehouse() loads both states and validates their 4:3 ratio.
+drawFactoryWarehouse(ctx, world) draws the complete intact room in phase one.
+At breach timer 2.15, the roof-torn painting fades in over 0.7 seconds.
+Combat/dying/defeated retain the roof-torn room.
+Barracks, robot-carcase collision cover, boss and doorway effects remain separate gameplay sprites; they are not duplicated in either background painting.
+

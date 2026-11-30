@@ -1,0 +1,26 @@
+Ordinary room scenery — aspect-preserving rendering
+
+The historical chapter atlas was split into independently scaled strips: its
+top 32% became a 1200 x 103 header and narrow sides became 95 x 687 strips.
+Its floor was also dimly stretched under opaque vector grass/grid overlays.
+
+Current scene-art.js reads chapters-v7.png as three columns and two rows of
+complete 4:3 painted rooms. Upper row: machine warehouse / office / high-rise.
+Lower row: wilderness / greenhouse / biological lab. Each room is drawn to
+the arena's 1200 x 900 logical 4:3 view.
+scene-image.js computes ONE uniform scale and crops to cover the destination.
+Source crop and destination have identical width/height ratios, so there are
+never independent horizontal and vertical scales.
+
+Renderer pans that fixed world through the camera. Viewport changes only alter
+the visible area; they do not change the proportion of the architecture.
+The historical square atlas fallback uses the same proportional cover method.
+
+NPC, ordinary combat and challenge rooms share this drawing path. Each chapter
+keeps its own painting. The old opaque grass plane, repeated vector
+wall bars and scenery accents no longer cover the painting. Collision props,
+motion, exits and navigation retain their original world positions. Factory
+and sewer boss scenery paths are unchanged.
+
+Relevant files: scene-image.js, scene-art.js, journey.js, render.js.
+Only syntax checking was performed; no test suite or browser automation.

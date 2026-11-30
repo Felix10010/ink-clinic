@@ -1,0 +1,21 @@
+2026-11-30 · EP15 sewer phase-two CANDIDATE
+
+Official recording: 执此剑者 / 塞壬唱片-MSR, from 明日方舟OST5.
+Official page: http[local source path omitted]
+Official metadata: http[local source path omitted]
+Game mapping supplied and verified by root: 15-2 执此剑者, bat_mptxs, Ascalon appearance battle.
+
+Runtime candidate: ink-sewer-ep15-loop-v1.wav
+Opening source range 1.355–28.783 seconds, duration 27.429 seconds.
+Stereo 48 kHz, PCM16. Main gain 0.80. No silent gap or main start/end fade.
+Tail uses a 60 ms smooth transition into original pre-roll so the wrap itself follows adjacent source samples.
+No water, flare, growl, footsteps or other environmental layer is mixed into this file. Root mixes the separate phase-one environment at reduced level.
+
+VOCAL AUDITION LIMIT: this is an OPENING-PASSAGE CANDIDATE, not a certified instrumental extraction. The official metadata has lyricUrl:null, which does not rule out wordless voice or choir. No listening or source-separation model was used. The user explicitly authorized a loop candidate for audition.
+
+Audition only: ink-sewer-phase2-preview-v1.wav, 16 seconds with a short preview-only start/end fade. Never trigger the full preview as an attack sound.
+
+Rights: official MSR / Hypergryph recording, not original project composition. Editing does not grant a redistribution or competition-release license. Keep this attribution and confirm license before external publication.
+
+Generator: work/prepare_ep15_sewer.mjs
+Source original and metadata remain unmodified in work/music-source. SHA, levels and format: SEWER-EP15-SOURCE.json.

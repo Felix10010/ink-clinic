@@ -1,0 +1,34 @@
+// Articulation uses the approved raster art without replacing any source image.
+export const RIGS={
+ hero:{head:[.08,0,.95,.58],armCut:.28,armTop:.58,armBottom:.86,shoulderY:.64,elbowY:.76,hipY:.84,kneeY:.93,hipL:.38,hipR:.63},
+ biological:{head:[.42,.06,1,.54],armCut:.29,armTop:.40,armBottom:.86,shoulderY:.44,elbowY:.59,hipY:.65,kneeY:.83,hipL:.36,hipR:.66},
+ classic:{head:[.57,.02,1,.41],armCut:.36,armTop:.36,armBottom:.83,shoulderY:.39,elbowY:.60,hipY:.68,kneeY:.85,hipL:.34,hipR:.66},
+ machine:{head:[.18,0,.72,.32],armCut:.28,armTop:.31,armBottom:.86,shoulderY:.36,elbowY:.53,hipY:.66,kneeY:.84,hipL:.39,hipR:.63},
+ charger:{head:[.36,0,.86,.40],armCut:.35,armTop:.32,armBottom:.96,shoulderY:.36,elbowY:.56,hipY:.74,kneeY:.87,hipL:.35,hipR:.65},
+ boss:{head:[.28,0,.73,.31],armCut:.34,armTop:.22,armBottom:.94,shoulderY:.31,elbowY:.53,hipY:.77,kneeY:.89,hipL:.37,hipR:.64},
+ warden:{head:[.33,.02,.75,.34],armCut:.34,armTop:.22,armBottom:.94,shoulderY:.31,elbowY:.54,hipY:.77,kneeY:.89,hipL:.37,hipR:.64},
+ drone:{head:null,armCut:.39,armTop:.50,armBottom:.95,shoulderY:.52,elbowY:.72,hipY:2,kneeY:2,hipL:.35,hipR:.65,floating:true},
+};
+export const PARTS=['torso','head','upperL','foreL','upperR','foreR','thighL','shinL','thighR','shinR','cloth','rotorL','rotorR'];
+export function partForPixel(kind,x,y,rgba,direction=0){const r={...(RIGS[kind]||RIGS.hero)};if(kind==='hero'&&(direction===1||direction===3))r.armCut=.35;
+ if(kind==='drone'&&y<.49){if(x<.31)return 'rotorL';if(x>.71)return 'rotorR';}
+ if(r.head&&x>=r.head[0]&&x<=r.head[2]&&y>=r.head[1]&&y<=r.head[3])return 'head';
+ if(kind==='hero'&&y>.54&&y<.83&&x>.50&&x<.90&&rgba[0]>130&&rgba[1]<170&&rgba[2]<95)return 'cloth';
+ if(y>r.armTop&&y<r.armBottom){if(x<r.armCut)return y<r.elbowY?'upperL':'foreL';if(x>1-r.armCut)return y<r.elbowY?'upperR':'foreR';}
+ if(y>=r.hipY-.015)return x<.5?(y<r.kneeY?'thighL':'shinL'):(y<r.kneeY?'thighR':'shinR');
+ return 'torso';}
+export function makeRig(source,kind,direction=0){const w=source.width,h=source.height,sc=source.getContext('2d',{willReadFrequently:true}),pixels=sc.getImageData(0,0,w,h),buffers=Object.fromEntries(PARTS.map(n=>[n,new Uint8ClampedArray(pixels.data.length)]));for(let y=0;y<h;y++)for(let x=0;x<w;x++){const i=(y*w+x)*4;if(pixels.data[i+3]<128)continue;const rgba=pixels.data.subarray(i,i+4),part=partForPixel(kind,(x+.5)/w,(y+.5)/h,rgba,direction);buffers[part].set([rgba[0],rgba[1],rgba[2],255],i);}const parts={};for(const name of PARTS){const c=document.createElement('canvas');c.width=w;c.height=h;c.getContext('2d').putImageData(new ImageData(buffers[name],w,h),0,0);parts[name]=c;}const r={...(RIGS[kind]||RIGS.hero)};if(kind==='hero'&&(direction===1||direction===3))r.armCut=.35;const colorAt=(x,y)=>{for(let d=0;d<5;d++)for(const [dx,dy]of[[d,0],[-d,0],[0,d],[0,-d]]){const i=(Math.max(0,Math.min(h-1,Math.round(y*h)+dy))*w+Math.max(0,Math.min(w-1,Math.round(x*w)+dx)))*4;if(pixels.data[i+3]>128)return `rgb(${pixels.data[i]},${pixels.data[i+1]},${pixels.data[i+2]})`;}return '#24303b';};return {w,h,parts,config:r,kind,legColor:colorAt(.4,r.kneeY<1?r.kneeY:.6),neckColor:colorAt(.5,r.head?.[3]||.4),armColor:colorAt(.18,r.elbowY)};}
+function pivot(ctx,x,y,a,fn){ctx.save();ctx.translate(x,y);ctx.rotate(a);ctx.translate(-x,-y);fn();ctx.restore();}
+export function bakeRigFrame(rig,pose){const {w,h,parts,config:r,kind}=rig;if(kind!=='hero'){pose={...pose};const factor=['boss','warden','charger'].includes(kind)?.48:.65;for(const k of ['armL','armR','body','head','legL','legR','kneeL','kneeR'])pose[k]*=factor;}const pad=Math.ceil(h*.6),canvas=document.createElement('canvas');canvas.width=w+pad*2;canvas.height=h+pad*2;const c=canvas.getContext('2d',{willReadFrequently:true});c.imageSmoothingEnabled=false;c.translate(pad+w/2+pose.rootX*h,pad+h+pose.rootY*h);c.rotate(pose.root);c.translate(-w/2,-h);const by=pose.bodyY*h;
+ const part=n=>c.drawImage(parts[n],0,0),hipY=r.hipY*h,shoulderY=r.shoulderY*h;
+ const leg=side=>{if(r.floating)return;const hx=(side==='L'?r.hipL:r.hipR)*w,lift=pose['lift'+side]*h;c.save();c.translate(0,by-lift);pivot(c,hx,hipY,pose['leg'+side],()=>{c.fillStyle=rig.legColor;c.fillRect(Math.round(hx-2),Math.round(hipY-1),4,5);part('thigh'+side);pivot(c,hx,r.kneeY*h,pose['knee'+side],()=>{c.fillStyle=rig.legColor;c.fillRect(Math.round(hx-2),Math.round(r.kneeY*h-2),4,5);part('shin'+side);});});c.restore();};
+ const arm=side=>{const sx=(side==='L'?r.armCut*.65:1-r.armCut*.65)*w,ex=(side==='L'?r.armCut*.6:1-r.armCut*.6)*w;c.save();c.translate((side==='L'?-1:1)*pose.reach*h,0);pivot(c,sx,shoulderY,pose['arm'+side],()=>{const joint=Math.max(2,Math.round(w*(kind==='hero'?.075:.10)));c.fillStyle=rig.armColor;c.fillRect(Math.round(sx-joint/2),Math.round(shoulderY-joint/2),joint,joint);part('upper'+side);pivot(c,ex,r.elbowY*h,pose['elbow'+side]+Math.abs(pose['arm'+side])*.16,()=>{c.fillStyle=rig.armColor;c.fillRect(Math.round(ex-joint/2),Math.round(r.elbowY*h-joint/2),joint,joint);part('fore'+side);});});c.restore();};
+ leg('L');leg('R');c.save();c.translate(0,by);pivot(c,w*.5,Math.min(.7,r.hipY)*h,pose.body,()=>{arm('L');part('torso');if(r.head){c.fillStyle=rig.neckColor;c.fillRect(Math.round(w*.5-2),Math.round(r.head[3]*h-2),4,6);pivot(c,w*(r.head[0]+r.head[2])/2,h*r.head[3],pose.head,()=>{c.save();c.translate(0,pose.headY*h);part('head');c.restore();});}arm('R');pivot(c,w*.67,h*.65,pose.cloth,()=>part('cloth'));
+ if(r.floating){part('rotorL');part('rotorR');const phase=pose.frame%4;for(const x of [w*.16,w*.855]){c.save();c.translate(Math.round(x),Math.round(h*.255));c.rotate(phase*Math.PI/4);c.fillStyle='#8ee9d9';c.fillRect(-Math.round(w*.09),-1,Math.round(w*.18),2);c.fillRect(-1,-Math.round(h*.085),2,Math.round(h*.17));c.restore();}}
+ });c.restore();
+ // Threshold only the baked render, keeping the generated original files intact.
+ c.setTransform(1,0,0,1,0,0);const data=c.getImageData(0,0,canvas.width,canvas.height);for(let i=3;i<data.data.length;i+=4)data.data[i]=data.data[i]>127?255:0;if(kind!=='hero')trimRigFragments(data.data,canvas.width,canvas.height);c.putImageData(data,0,0);return {canvas,anchorX:pad+w/2,anchorY:pad+h,w,h};}
+
+// Eliminate tiny detached slivers produced at a raster layer cut. Connected
+// hands/feet remain; this only affects the cached animation render.
+function trimRigFragments(d,w,h){const seen=new Uint8Array(w*h),groups=[];let max=0;for(let p=0;p<w*h;p++){if(seen[p]||!d[p*4+3])continue;const q=[p];seen[p]=1;for(let n=0;n<q.length;n++){const v=q[n],x=v%w,y=Math.floor(v/w);for(let dy=-1;dy<=1;dy++)for(let dx=-1;dx<=1;dx++){const xx=x+dx,yy=y+dy,i=yy*w+xx;if(xx>=0&&xx<w&&yy>=0&&yy<h&&!seen[i]&&d[i*4+3]){seen[i]=1;q.push(i);}}}max=Math.max(max,q.length);groups.push(q);}for(const q of groups)if(q.length<max*.08)for(const p of q)d[p*4+3]=0;}

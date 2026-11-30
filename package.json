@@ -1,0 +1,16 @@
+{
+  "name": "ink-clinic",
+  "version": "0.12.2",
+  "private": true,
+  "type": "module",
+  "description": "Pixel action game: Ink Clinic",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node server.mjs",
+    "dev": "node server.mjs",
+    "build": "node scripts/build-site.mjs",
+    "check:syntax": "node scripts/check-syntax.mjs"
+  }
+}

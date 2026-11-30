@@ -1,0 +1,2032 @@
+{
+  "version": "0.12.2",
+  "entry": "dist/index.html",
+  "buildOutput": "site/",
+  "preparedAt": "2026-11-30T04:40:47.762Z",
+  "runtimeFiles": 200,
+  "runtimeBytes": 128086756,
+  "selection": "Reachable formal HTML/ESM/CSS graph, literal asset references, named runtime assets and expanded dynamic asset paths. No runtime code is rewritten.",
+  "dynamicPatterns": {
+    "assets/actors/${kind}-actions-v5.png": [
+      "assets/actors/biological-actions-v5.png",
+      "assets/actors/boss-actions-v5.png",
+      "assets/actors/charger-actions-v5.png",
+      "assets/actors/classic-actions-v5.png",
+      "assets/actors/drone-actions-v5.png",
+      "assets/actors/machine-actions-v5.png",
+      "assets/actors/warden-actions-v5.png"
+    ],
+    "assets/actors/${kind}-walk-v5.png": [
+      "assets/actors/biological-walk-v5.png",
+      "assets/actors/boss-walk-v5.png",
+      "assets/actors/charger-walk-v5.png",
+      "assets/actors/classic-walk-v5.png",
+      "assets/actors/drone-walk-v5.png",
+      "assets/actors/hero-walk-v5.png",
+      "assets/actors/machine-walk-v5.png",
+      "assets/actors/warden-walk-v5.png"
+    ]
+  },
+  "omitted": [
+    "review and animation-lab pages",
+    "tests and historical reports",
+    "browser recordings and screenshots",
+    "audio audition mixes and unreferenced drafts",
+    "original source recordings",
+    "local paths, caches, saves and credentials"
+  ],
+  "files": [
+    {
+      "path": ".gitignore",
+      "bytes": 154,
+      "sha256": "1f1160f7510cf5b0e72b32cdb68ecb32316886410857cb0f49497062a6746cec"
+    },
+    {
+      "path": "QODER-DEPLOY.md",
+      "bytes": 2032,
+      "sha256": "bbf95871c31ccd84cbbdf8d86b3770e99f88c5548e05f4dbaac50eda5b94bcb7"
+    },
+    {
+      "path": "README.md",
+      "bytes": 3494,
+      "sha256": "00adaa47ff81e93707f872649add40319f39c344e27b3a4c9300c4f68a47532c"
+    },
+    {
+      "path": "dist/actors.js",
+      "bytes": 12266,
+      "sha256": "f6360354baf9f017dcd961e084c98bd3910e5fb6d3eb656fe843d1e3cc8d11f6",
+      "reasons": [
+        "app.js ESM import",
+        "codex-ui.js ESM import",
+        "field-art.js ESM import",
+        "hub.js ESM import",
+        "render.js ESM import",
+        "runtime-loading.js ESM import",
+        "world.js ESM import"
+      ]
+    },
+    {
+      "path": "dist/animation.js",
+      "bytes": 13498,
+      "sha256": "6d13b67ca337f37a580f3ac38e9f2c3237b5c1785a01513e83d5157ae5610a80",
+      "reasons": [
+        "actors.js ESM import",
+        "held-weapon.js ESM import",
+        "render.js ESM import"
+      ]
+    },
+    {
+      "path": "dist/app.js",
+      "bytes": 26116,
+      "sha256": "dd0951989c6d7bb4305b81ab0ee65ce96f9d23931e15be8025ada49f53bde4a6",
+      "reasons": [
+        "index.html HTML reference"
+      ]
+    },
+    {
+      "path": "dist/assets/actors/biological-actions-v5.png",
+      "bytes": 2357293,
+      "sha256": "60e6f9f362d797171272e6b0ee4f97f0d229f842f2228ea60f7cb40e052e6e21",
+      "reasons": [
+        "actors.js asset reference (dynamic pattern)"
+      ]
+    },
+    {
+      "path": "dist/assets/actors/biological-v3.png",
+      "bytes": 1093559,
+      "sha256": "3c2ea03c20e90da29079e7042363dc698a80db3352005304b13566640fbeb110",
+      "reasons": [
+        "actors.js asset reference"
+      ]
+    },
+    {
+      "path": "dist/assets/actors/biological-v4.png",
+      "bytes": 1028815,
+      "sha256": "693961592e0666a05b7f145bdf6afdc91502ae5a613bc3b81cfc1dc4fdfc42b7",
+      "reasons": [
+        "actors.js asset reference"
+      ]
+    },
+    {
+      "path": "dist/assets/actors/biological-walk-v5.png",
+      "bytes": 1273643,
+      "sha256": "3308f2062a953b7963c23b63359d5d47fb2b6ea6d109c587549b31366b1a78e1",
+      "reasons": [
+        "actors.js asset reference (dynamic pattern)"
+      ]
+    },
+    {
+      "path": "dist/assets/actors/boss-actions-v5.png",
+      "bytes": 2725031,
+      "sha256": "acda24a6dadcf4889bfc14a5fd661f5b52e148e558c623d9c8bb3a635208a91a",
+      "reasons": [
+        "actors.js asset reference (dynamic pattern)"
+      ]
+    },
+    {
+      "path": "dist/assets/actors/boss-v3.png",
+      "bytes": 1877740,
+      "sha256": "1feb790aa9e0f6b54420ca4a37023060a7dad6ef7b7180bdec81ebda2719169b",
+      "reasons": [
+        "actors.js asset reference"
+      ]
+    },
+    {
+      "path": "dist/assets/actors/boss-v4.png",
+      "bytes": 1801011,
+      "sha256": "6275cd0fc988512885ce9c3378879d9925ee00c732a02843e7fdd5a09ca13956",
+      "reasons": [
+        "actors.js asset reference"
+      ]
+    },
+    {
+      "path": "dist/assets/actors/boss-walk-v5.png",
+      "bytes": 2152498,
+      "sha256": "73d3cfd6c5ff651962aa17dda90fb3932ce5ef174b4ec29b67e05f82612f89fd",
+      "reasons": [
+        "actors.js asset reference (dynamic pattern)"
+      ]
+    },
+    {
+      "path": "dist/assets/actors/charger-actions-v5.png",
+      "bytes": 2560172,
+      "sha256": "32cb6600b46e2e8aca49a1c0eb0f3a765c82c3a09f0c82426417e9296fa40489",
+      "reasons": [
+        "actors.js asset reference (dynamic pattern)"
+      ]
+    },
+    {
+      "path": "dist/assets/actors/charger-v3.png",
+      "bytes": 1468203,
+      "sha256": "a8be27ec397688d7866f8575690eb538fb3c2746bfaee919246466aee6294e3e",
+      "reasons": [
+        "actors.js asset reference"
+      ]
+    },
+    {
+      "path": "dist/assets/actors/charger-walk-v5.png",
+      "bytes": 2190637,
+      "sha256": "e7aa6d078349793d183096bd4f4a9c86c69ae60af8d5616fa6be9827277c95f1",
+      "reasons": [
+        "actors.js asset reference (dynamic pattern)"
+      ]
+    },
+    {
+      "path": "dist/assets/actors/classic-actions-v5.png",
+      "bytes": 2680618,
+      "sha256": "512e52e5d12c3ef6d0bd363dad8daf5206898fba0ed8e269059e9a28eedbed0a",
+      "reasons": [
+        "actors.js asset reference (dynamic pattern)"
+      ]
+    },
+    {
+      "path": "dist/assets/actors/classic-walk-v5.png",
+      "bytes": 1166490,
+      "sha256": "4d5272b8f9766efe3c1ffa7197a9663137e7d6d2129d7490688e61be9d21dec9",
+      "reasons": [
+        "actors.js asset reference (dynamic pattern)"
+      ]
+    },
+    {
+      "path": "dist/assets/actors/drone-actions-v5.png",
+      "bytes": 2495732,
+      "sha256": "fc69bee887aa3fefc67b72c136bd33ae3659db692bea50a4a9f457e26236e3ce",
+      "reasons": [
+        "actors.js asset reference (dynamic pattern)"
+      ]
+    },
+    {
+      "path": "dist/assets/actors/drone-v3.png",
+      "bytes": 1057535,
+      "sha256": "976d93d00094c5ab30b88035bf04291876414ffb6ef6ec908243e72e920f7ef8",
+      "reasons": [
+        "actors.js asset reference"
+      ]
+    },
+    {
+      "path": "dist/assets/actors/drone-walk-v5.png",
+      "bytes": 1613566,
+      "sha256": "8ff67fbe014109a7bdfbbc9a0b46631651ee36e12412f00ede665756e6f71f50",
+      "reasons": [
+        "actors.js asset reference (dynamic pattern)"
+      ]
+    },
+    {
+      "path": "dist/assets/actors/hero-ink-walk-v9.png",
+      "bytes": 1437534,
+      "sha256": "06ccb4660613b777530fb0961fa3853a29bf8aab406369cc8809f4e43cd7143b",
+      "reasons": [
+        "actors.js asset reference"
+      ]
+    },
+    {
+      "path": "dist/assets/actors/hero-walk-v5.png",
+      "bytes": 1128398,
+      "sha256": "7ec3f3574bedbcd49986e28a311adc4fa1cdd0586c8815ff0984fbf678572c89",
+      "reasons": [
+        "actors.js asset reference (dynamic pattern)"
+      ]
+    },
+    {
+      "path": "dist/assets/actors/machine-actions-v5.png",
+      "bytes": 2508690,
+      "sha256": "534f4a95af8f2f3499aaedc4a75ad16bd2760be6127d3e6c45d58827c6ab1f35",
+      "reasons": [
+        "actors.js asset reference (dynamic pattern)"
+      ]
+    },
+    {
+      "path": "dist/assets/actors/machine-v3.png",
+      "bytes": 913636,
+      "sha256": "b7a6a96add9e4a2babbce872b4a43a864104fce9945c70d70b9b7b3d1b689054",
+      "reasons": [
+        "actors.js asset reference"
+      ]
+    },
+    {
+      "path": "dist/assets/actors/machine-walk-v5.png",
+      "bytes": 1133767,
+      "sha256": "52a9f4ced5f4552c066f7f346adc5fa055e102f3642601fdbee2042ce383c39a",
+      "reasons": [
+        "actors.js asset reference (dynamic pattern)"
+      ]
+    },
+    {
+      "path": "dist/assets/actors/warden-actions-v5.png",
+      "bytes": 2672342,
+      "sha256": "f95d36fe83fd6c1479dbfe2a198cba3abfe1bb36527aaa5de91322be64e3f4c2",
+      "reasons": [
+        "actors.js asset reference (dynamic pattern)"
+      ]
+    },
+    {
+      "path": "dist/assets/actors/warden-walk-v5.png",
+      "bytes": 2212228,
+      "sha256": "b47aa9921e945a8c35d4a76daf716ce55de57b9412a8d2d8a0f6dda077feb34d",
+      "reasons": [
+        "actors.js asset reference (dynamic pattern)"
+      ]
+    },
+    {
+      "path": "dist/assets/audio/ink-combat-loop.wav",
+      "bytes": 7801948,
+      "sha256": "7507d3505d73db8d8a704d6a26d7565ef16979d624c30089671b699e25cb6ce8",
+      "reasons": [
+        "music.js named asset"
+      ]
+    },
+    {
+      "path": "dist/assets/audio/ink-enemy-shot.wav",
+      "bytes": 18604,
+      "sha256": "776477de6c02b0ef0693cf2f02527a847e1a5138b85593d02865d2865d5c22f9",
+      "reasons": [
+        "audio.js named asset"
+      ]
+    },
+    {
+      "path": "dist/assets/audio/ink-enemy-spit.wav",
+      "bytes": 26924,
+      "sha256": "f4f752d29972e9e212cfb497afc2bd3f75339b1b1d7a160c3815a3468c7ce3a6",
+      "reasons": [
+        "audio.js named asset"
+      ]
+    },
+    {
+      "path": "dist/assets/audio/ink-evac-aircraft.wav",
+      "bytes": 921644,
+      "sha256": "f541ebda9b7a93ed64ec6f33a1ee3ee056dc8a2edaae3ef53f1e0c4d978f85db",
+      "reasons": [
+        "sewer-horde-audio.js named asset"
+      ]
+    },
+    {
+      "path": "dist/assets/audio/ink-evac-latch.wav",
+      "bytes": 115244,
+      "sha256": "fc4d4a83805031802a6e7e2674e643dca438375632550b86198ab47b355c6d44",
+      "reasons": [
+        "sewer-horde-audio.js named asset"
+      ]
+    },
+    {
+      "path": "dist/assets/audio/ink-factory-assembly.wav",
+      "bytes": 19244,
+      "sha256": "48f9240bad2459ae0c2fea481a1fae7fa69cd813f0b8cdfdd85cdb92399d473d",
+      "reasons": [
+        "factory-audio.js named asset"
+      ]
+    },
+    {
+      "path": "dist/assets/audio/ink-factory-boost.wav",
+      "bytes": 41644,
+      "sha256": "b485a2326dd9e4cc260a6f25f41e9d70462b126e1f0f7bd6316ccb2b28874946",
+      "reasons": [
+        "factory-audio.js named asset"
+      ]
+    },
+    {
+      "path": "dist/assets/audio/ink-factory-chain-form.wav",
+      "bytes": 42924,
+      "sha256": "87d9db69094a046006e90b8774f98a91bd9e80d7cc066a7c839fa5b56eb30b50",
+      "reasons": [
+        "factory-audio.js named asset"
+      ]
+    },
+    {
+      "path": "dist/assets/audio/ink-factory-chain.wav",
+      "bytes": 34604,
+      "sha256": "de343ecba0f818fe7753ecb43f34fd921e71188ed0381423af850f0706999d9f",
+      "reasons": [
+        "factory-audio.js named asset"
+      ]
+    },
+    {
+      "path": "dist/assets/audio/ink-factory-dash.wav",
+      "bytes": 51244,
+      "sha256": "95e5f15b1b4c41301a348bf12d2f15f515476dc35afa33ef187520a483767dcd",
+      "reasons": [
+        "factory-audio.js named asset"
+      ]
+    },
+    {
+      "path": "dist/assets/audio/ink-factory-death.wav",
+      "bytes": 144044,
+      "sha256": "5ab142e1e5a05c2445a7b7d9292dd8428607ee5fcfce289805cd02d15c330619",
+      "reasons": [
+        "factory-audio.js named asset"
+      ]
+    },
+    {
+      "path": "dist/assets/audio/ink-factory-entry-sequence.wav",
+      "bytes": 268844,
+      "sha256": "1b28432c78567f1900171830e9316dc98a0c1289929c3a54c18f820c752cd403",
+      "reasons": [
+        "factory-audio.js named asset"
+      ]
+    },
+    {
+      "path": "dist/assets/audio/ink-factory-ep16-cable-loop.wav",
+      "bytes": 11004224,
+      "sha256": "a4bebbcab5b5c4e8c35ea29a1d9e97b5f140adc1884617a21fa4be5c67175a7a",
+      "reasons": [
+        "music.js named asset"
+      ]
+    },
+    {
+      "path": "dist/assets/audio/ink-factory-grab.wav",
+      "bytes": 28844,
+      "sha256": "783a4058284ecb22e3f11d33daa7126be76e98eb4eeb331d66424372d607cb92",
+      "reasons": [
+        "factory-audio.js named asset"
+      ]
+    },
+    {
+      "path": "dist/assets/audio/ink-factory-missile-launch.wav",
+      "bytes": 29484,
+      "sha256": "dfc8e80df4581165cdbd1e311f2d41913c7ff0237ec5e9680aec92417b628f9b",
+      "reasons": [
+        "factory-audio.js named asset"
+      ]
+    },
+    {
+      "path": "dist/assets/audio/ink-factory-part-break.wav",
+      "bytes": 37804,
+      "sha256": "b3e3bc9cf7fb2789908c00e51065650b0cf61884596dcfcd4ae6830ee7670e43",
+      "reasons": [
+        "factory-audio.js named asset"
+      ]
+    },
+    {
+      "path": "dist/assets/audio/ink-factory-phase1-loop.wav",
+      "bytes": 4608044,
+      "sha256": "269fb6194d369d43cb83fcb69c1b01fb089f20460982af537cfd6a3a40704c4e",
+      "reasons": [
+        "music.js named asset"
+      ]
+    },
+    {
+      "path": "dist/assets/audio/ink-factory-slam.wav",
+      "bytes": 46764,
+      "sha256": "93e7cd45691b2734bc99c5fd417c5e4a2ac22b541c240a7078b7fa90f7d8d296",
+      "reasons": [
+        "factory-audio.js named asset"
+      ]
+    },
+    {
+      "path": "dist/assets/audio/ink-factory-step.wav",
+      "bytes": 33324,
+      "sha256": "8600e941ff5d6f87a66b49deb42433025854751b209519e1476ec6c77443b23b",
+      "reasons": [
+        "factory-audio.js named asset"
+      ]
+    },
+    {
+      "path": "dist/assets/audio/ink-factory-weld.wav",
+      "bytes": 21804,
+      "sha256": "d313fabbc8d2d45f7c3d8d4ef88d740363e31ee5d3d4fae7cea6f2e5cef6944a",
+      "reasons": [
+        "factory-audio.js named asset"
+      ]
+    },
+    {
+      "path": "dist/assets/audio/ink-gun-cinder-v2.wav",
+      "bytes": 57644,
+      "sha256": "abeac75ed9d7f12f07ecb286283711c5dfc3b6e77145eb628d08dc627c0d8ede",
+      "reasons": [
+        "audio.js named asset"
+      ]
+    },
+    {
+      "path": "dist/assets/audio/ink-gun-ghost-v2.wav",
+      "bytes": 38444,
+      "sha256": "bd118b9fe1903c19397676327566aaafebf38edeb2282df846fee6372e2e0d83",
+      "reasons": [
+        "audio.js named asset"
+      ]
+    },
+    {
+      "path": "dist/assets/audio/ink-gun-needle-v2.wav",
+      "bytes": 25004,
+      "sha256": "dea277ff1f588672e9e2411a6f9383cfb6a3827eb66184a7153a11807a682c29",
+      "reasons": [
+        "audio.js named asset"
+      ]
+    },
+    {
+      "path": "dist/assets/audio/ink-gun-rail-v2.wav",
+      "bytes": 48044,
+      "sha256": "8b566f4c91aa3e291780daab2c42fd387da6ddf8648b747301cb5dea8770dad7",
+      "reasons": [
+        "audio.js named asset"
+      ]
+    },
+    {
+      "path": "dist/assets/audio/ink-hammer-charge-v2.wav",
+      "bytes": 163244,
+      "sha256": "045c966b643d5e4aff53afa1c313a996e033e0a868b24da9ceef8e65971684d2",
+      "reasons": [
+        "audio.js named asset"
+      ]
+    },
+    {
+      "path": "dist/assets/audio/ink-hammer-full-v2.wav",
+      "bytes": 151724,
+      "sha256": "4d6eedb37ade3f7a93b808bfaf3bbee53740249cccb96c1c5c1d879e141f65c8",
+      "reasons": [
+        "audio.js named asset"
+      ]
+    },
+    {
+      "path": "dist/assets/audio/ink-hammer-heavy-v2.wav",
+      "bytes": 122924,
+      "sha256": "63f54be02d8d4df4f19579eb25313f006234f92fce8bf5952482683cde4719fa",
+      "reasons": [
+        "audio.js named asset"
+      ]
+    },
+    {
+      "path": "dist/assets/audio/ink-hammer-impact-v2.wav",
+      "bytes": 92204,
+      "sha256": "09bb0aee72421eeec185e44581a15f77f6ac0d913d57e46bb3b8bef28baafb1d",
+      "reasons": [
+        "audio.js named asset"
+      ]
+    },
+    {
+      "path": "dist/assets/audio/ink-horde-land.wav",
+      "bytes": 84524,
+      "sha256": "5d0213b56218f7d993482fb44764e2f464e31d7c759cb504ba16cdd069cd1e30",
+      "reasons": [
+        "sewer-horde-audio.js named asset"
+      ]
+    },
+    {
+      "path": "dist/assets/audio/ink-horde-wave.wav",
+      "bytes": 240044,
+      "sha256": "8ff43d04d90e5c36b02e658d235943dfe7de5aace201b8f96a0feceff4880f38",
+      "reasons": [
+        "sewer-horde-audio.js named asset"
+      ]
+    },
+    {
+      "path": "dist/assets/audio/ink-impact-body-1.wav",
+      "bytes": 42284,
+      "sha256": "0159cb4fe1abf66f089abd5bc5bda01a886742764a8aee0d47d4fdbaac5ca0b4",
+      "reasons": [
+        "audio.js named asset"
+      ]
+    },
+    {
+      "path": "dist/assets/audio/ink-impact-body-2.wav",
+      "bytes": 42284,
+      "sha256": "0b123155c1775e3ff5619455200610f4027a11dd29e60198dcb7307a84a925f5",
+      "reasons": [
+        "audio.js named asset"
+      ]
+    },
+    {
+      "path": "dist/assets/audio/ink-impact-critical.wav",
+      "bytes": 65324,
+      "sha256": "2c3c809273e74df28790407a80632349b6613dc353fac17b918e2f07e10b8ade",
+      "reasons": [
+        "audio.js named asset"
+      ]
+    },
+    {
+      "path": "dist/assets/audio/ink-impact-electric.wav",
+      "bytes": 38444,
+      "sha256": "64c411d944a6ecae12e28e62b2572f482d897614665ce7614f851515a3cc87ca",
+      "reasons": [
+        "audio.js named asset"
+      ]
+    },
+    {
+      "path": "dist/assets/audio/ink-impact-flesh-1.wav",
+      "bytes": 42284,
+      "sha256": "68bfe06684f41c975980a5ba650ebac61b2508702fbd52a2237cbf93a1e997a8",
+      "reasons": [
+        "audio.js named asset"
+      ]
+    },
+    {
+      "path": "dist/assets/audio/ink-impact-flesh-2.wav",
+      "bytes": 42284,
+      "sha256": "87fba571466f46502056f90a490eddc31c3891728bb42443cdb873fced00900c",
+      "reasons": [
+        "audio.js named asset"
+      ]
+    },
+    {
+      "path": "dist/assets/audio/ink-impact-flesh-3.wav",
+      "bytes": 42284,
+      "sha256": "677a8d30767f6cb6614c80608a6c138fc0cfb5fa5a90ced70862141f23968095",
+      "reasons": [
+        "audio.js named asset"
+      ]
+    },
+    {
+      "path": "dist/assets/audio/ink-impact-metal-1.wav",
+      "bytes": 47084,
+      "sha256": "c9994c4f45c831d46c6f5566e1e5b9c3ec95f889be3e52057756ac0819400a88",
+      "reasons": [
+        "audio.js named asset"
+      ]
+    },
+    {
+      "path": "dist/assets/audio/ink-impact-metal-2.wav",
+      "bytes": 47084,
+      "sha256": "38bedb81cc1e491d2728b508b4c3e2220bac089507a763a867bb8553f8a24021",
+      "reasons": [
+        "audio.js named asset"
+      ]
+    },
+    {
+      "path": "dist/assets/audio/ink-impact-metal-3.wav",
+      "bytes": 47084,
+      "sha256": "a6bb974197aae3515c85d33f6a5d1cc0e9f4e9888b1985b0c179bcad24b30064",
+      "reasons": [
+        "audio.js named asset"
+      ]
+    },
+    {
+      "path": "dist/assets/audio/ink-impact-protocol.wav",
+      "bytes": 32684,
+      "sha256": "48897af50728a4346d5f65f890c8d1f2dc1ced5947f8f94dddc01284d37b25d3",
+      "reasons": [
+        "audio.js named asset"
+      ]
+    },
+    {
+      "path": "dist/assets/audio/ink-player-hurt.wav",
+      "bytes": 53804,
+      "sha256": "0e85180e9c56b20ea0af989ade600d7daa816bf8dedfdf417bf978942f6e111a",
+      "reasons": [
+        "audio.js named asset"
+      ]
+    },
+    {
+      "path": "dist/assets/audio/ink-portal-loop.wav",
+      "bytes": 1024044,
+      "sha256": "d600915fa6054ff3b388e99bdfa66991481a29464086f31c957acef013ab1f11",
+      "reasons": [
+        "loading.js asset reference"
+      ]
+    },
+    {
+      "path": "dist/assets/audio/ink-rest-loop.wav",
+      "bytes": 8777184,
+      "sha256": "f5826f474020e75ba7ada4eeee93c9ba21a49b7f7ca36cf2652acd3e2b35589b",
+      "reasons": [
+        "music.js named asset"
+      ]
+    },
+    {
+      "path": "dist/assets/audio/ink-rocket-impact.wav",
+      "bytes": 192044,
+      "sha256": "d96366155339844132f25259b400aab754f25a7c0165a784267bac86d229e327",
+      "reasons": [
+        "audio.js named asset"
+      ]
+    },
+    {
+      "path": "dist/assets/audio/ink-rocket-launch.wav",
+      "bytes": 101804,
+      "sha256": "12f772ad25fc91ffd0feb86fd9142ade5384e5f369b0d2407837773658937335",
+      "reasons": [
+        "audio.js named asset"
+      ]
+    },
+    {
+      "path": "dist/assets/audio/ink-saw-loop.wav",
+      "bytes": 192044,
+      "sha256": "66c722f253c282af7da1c372c3c21b1ccb33a4cd62c1bf5ed429c6a45766f90a",
+      "reasons": [
+        "audio.js named asset"
+      ]
+    },
+    {
+      "path": "dist/assets/audio/ink-sewer-collapse.wav",
+      "bytes": 614444,
+      "sha256": "7656c80bb94cfc918213ec7089d01e27a407441801b65e78a5888082f8be0843",
+      "reasons": [
+        "sewer-horde-audio.js named asset"
+      ]
+    },
+    {
+      "path": "dist/assets/audio/ink-sewer-ep15-intro-loop-v3.wav",
+      "bytes": 4071916,
+      "sha256": "119f1098d0ecc3cf8396535638023289f5ddef80ae9d4e9130afdd2e0b2b2496",
+      "reasons": [
+        "music.js named asset"
+      ]
+    },
+    {
+      "path": "dist/assets/audio/ink-sewer-flare-ignite.wav",
+      "bytes": 182444,
+      "sha256": "4ce34a14f702a9ee1a1f4fe8fa0e63e5bf893b83fef2600c07323b39071b2ad2",
+      "reasons": [
+        "sewer-horde-audio.js named asset"
+      ]
+    },
+    {
+      "path": "dist/assets/audio/ink-sewer-flare-loop.wav",
+      "bytes": 768044,
+      "sha256": "fa15b66b6f5b199d5a64ecf1ce78f2f6816c83c2e4a224ecfd7763bc2d9e8198",
+      "reasons": [
+        "sewer-horde-audio.js asset reference"
+      ]
+    },
+    {
+      "path": "dist/assets/audio/ink-sewer-footstep.wav",
+      "bytes": 47084,
+      "sha256": "fd408e2f2137d9960f9f9f6e3447df4869a410eb6dfc6ce840875263b292c642",
+      "reasons": [
+        "sewer-movement-audio.js named asset"
+      ]
+    },
+    {
+      "path": "dist/assets/audio/ink-sewer-monster-murmur-v3.wav",
+      "bytes": 215084,
+      "sha256": "7b972ac7903fa988db3745d4d17fb32b22cb5215a2f8abbc4c6519c266e69bb8",
+      "reasons": [
+        "sewer-movement-audio.js named asset"
+      ]
+    },
+    {
+      "path": "dist/assets/audio/ink-sewer-phase-change-v1.wav",
+      "bytes": 230444,
+      "sha256": "1a8a6aa2d07d1f0d36f409844851d1df26bff20496632a58d8db96ff927a075c",
+      "reasons": [
+        "music.js named asset"
+      ]
+    },
+    {
+      "path": "dist/assets/audio/ink-sewer-rush.wav",
+      "bytes": 88364,
+      "sha256": "cd8233ff81ec9a7b7781e560dc43a3b79cff9278958574094554298cc1697c2c",
+      "reasons": [
+        "sewer-movement-audio.js named asset"
+      ]
+    },
+    {
+      "path": "dist/assets/audio/ink-sword-swing-1-v2.wav",
+      "bytes": 44204,
+      "sha256": "b6ba41b58806030940f99908f5e00f7d93f537c42ffac6dbe81f2fc71a7b3503",
+      "reasons": [
+        "audio.js named asset"
+      ]
+    },
+    {
+      "path": "dist/assets/audio/ink-sword-swing-2-v2.wav",
+      "bytes": 38444,
+      "sha256": "b7e747d12ed779a060f9ece3739dff684a110e96cee0214a71047ef01f343a5e",
+      "reasons": [
+        "audio.js named asset"
+      ]
+    },
+    {
+      "path": "dist/assets/audio/ink-sword-swing-3-v2.wav",
+      "bytes": 65324,
+      "sha256": "b5b08dc2624d33a5dde9589a41dbb23b6755ddae207955e1b2ba82d2da83417a",
+      "reasons": [
+        "audio.js named asset"
+      ]
+    },
+    {
+      "path": "dist/assets/audio/ink-throw-catch-v2.wav",
+      "bytes": 34604,
+      "sha256": "7008ac32d6bc28ee42142f144303291fbffb44868c62be6f98f05847fa037ac1",
+      "reasons": [
+        "audio.js named asset"
+      ]
+    },
+    {
+      "path": "dist/assets/audio/ink-throw-release-v2.wav",
+      "bytes": 51884,
+      "sha256": "ea1b223e622bac4d6db1f9d8dc3c5db5588e189b5c6a10a997b196ef603a9fd1",
+      "reasons": [
+        "audio.js named asset"
+      ]
+    },
+    {
+      "path": "dist/assets/audio/metalClick.ogg",
+      "bytes": 13615,
+      "sha256": "9851a69d0c613e13bceef08060ecc4148f098ef487927cbebe270d642398a3b3",
+      "reasons": [
+        "audio.js named asset"
+      ]
+    },
+    {
+      "path": "dist/assets/audio/metalLatch.ogg",
+      "bytes": 10208,
+      "sha256": "ba9ba60b172b3ebc131a940f25793cd2e207aca7af73dc80d637277f060f1708",
+      "reasons": [
+        "audio.js named asset"
+      ]
+    },
+    {
+      "path": "dist/assets/audio/slime_000.ogg",
+      "bytes": 20870,
+      "sha256": "480ee82b690136ea9db6966a3c3033356b8274752795c4e37afd6b6defcfacff",
+      "reasons": [
+        "audio.js named asset"
+      ]
+    },
+    {
+      "path": "dist/assets/audio/thrusterFire_000.ogg",
+      "bytes": 201216,
+      "sha256": "0fdc474d93f209debf1fc4ea77765a669dcb7676db31b4d8a0a509685bccf374",
+      "reasons": [
+        "audio.js named asset"
+      ]
+    },
+    {
+      "path": "dist/assets/boss/boss-reward-chest-v1.png",
+      "bytes": 1089500,
+      "sha256": "ce06bf7a72e6ab375d2d1c6b80c052577e3e4d7c19ae9f65fd40d6029fb4c3e5",
+      "reasons": [
+        "boss-chest.js asset reference"
+      ]
+    },
+    {
+      "path": "dist/assets/boss/clinic-training-terminal-v1.png",
+      "bytes": 1062994,
+      "sha256": "988cf1b6883fa2ca94fbe3e6cbc63510aa097f0e10ad2973b6fb6ecbf7040149",
+      "reasons": [
+        "tutorial-art.js asset reference"
+      ]
+    },
+    {
+      "path": "dist/assets/boss/factory-approved-body.png",
+      "bytes": 2337993,
+      "sha256": "e1c1ffde306ff9c096d6b149bf38105d66f720ab2364f14563dfcca1478597db",
+      "reasons": [
+        "factory-boss-art.js asset reference",
+        "runtime-loading.js asset reference"
+      ]
+    },
+    {
+      "path": "dist/assets/boss/factory-approved-logo-source.png",
+      "bytes": 2144704,
+      "sha256": "ef866e900047e8aab4343cd99b6ea7be3f43010e8c4f352a9afd18794db0accd",
+      "reasons": [
+        "runtime-loading.js asset reference"
+      ]
+    },
+    {
+      "path": "dist/assets/boss/factory-barracks-frames-v1.png",
+      "bytes": 1501205,
+      "sha256": "2c87a0f3c2337db48b77e9207ecaef331103a73e71644fe20bc7071619b72bb9",
+      "reasons": [
+        "factory-barracks-art.js asset reference"
+      ]
+    },
+    {
+      "path": "dist/assets/boss/factory-explosion-frames-v1.png",
+      "bytes": 530479,
+      "sha256": "95b4357f616af64ac2a94281ab24d6a553987e414a8eed21ad8175fbf8359753",
+      "reasons": [
+        "explosion-art.js asset reference"
+      ]
+    },
+    {
+      "path": "dist/assets/boss/factory-final-wreck-v1.png",
+      "bytes": 1944977,
+      "sha256": "44972120b74034e2675b33b8cdefdb97696ca525945ad2ea70be6a314fbc6592",
+      "reasons": [
+        "factory-boss-art.js asset reference"
+      ]
+    },
+    {
+      "path": "dist/assets/boss/factory-gate-sparks-v1.png",
+      "bytes": 330146,
+      "sha256": "1921e35dea590930b00c2c9183a4801b52ce56724c0d54850be5e42bdbfa4ed4",
+      "reasons": [
+        "factory-gate-sparks.js asset reference"
+      ]
+    },
+    {
+      "path": "dist/assets/boss/factory-props-v1.png",
+      "bytes": 1860735,
+      "sha256": "ecdfe8b057c4e1a611b66a9e0d182eb51a38db58426b62078edefa30209b97b1",
+      "reasons": [
+        "factory-boss-art.js asset reference"
+      ]
+    },
+    {
+      "path": "dist/assets/boss/factory-rig-attachments-v2.png",
+      "bytes": 1402541,
+      "sha256": "8eeed7f6990850d5985b8f5845060401b1d132bd475c3d3ac62bc94cbb69669f",
+      "reasons": [
+        "factory-boss-art.js asset reference"
+      ]
+    },
+    {
+      "path": "dist/assets/boss/factory-rig-parts-v2.png",
+      "bytes": 1367073,
+      "sha256": "75152e58524ac6713711056cc03ef9578499db0e79e19e6dc63cec99cdc77251",
+      "reasons": [
+        "factory-boss-art.js asset reference"
+      ]
+    },
+    {
+      "path": "dist/assets/boss/factory-robot-scrap-walls-v1.png",
+      "bytes": 1049103,
+      "sha256": "4fd82311df7ff87d7c3658d174079d5b732e923ddb29e6e7ce3d93595c1fbcd9",
+      "reasons": [
+        "factory-scrap-walls.js asset reference"
+      ]
+    },
+    {
+      "path": "dist/assets/boss/factory-warehouse-intact-v1.png",
+      "bytes": 1807956,
+      "sha256": "7134f3f4064db1ed2f68aa9ab77c1be0a80c901f2ac4d056a0ab9aa480b79d44",
+      "reasons": [
+        "factory-warehouse.js asset reference"
+      ]
+    },
+    {
+      "path": "dist/assets/boss/factory-warehouse-torn-v1.png",
+      "bytes": 1843303,
+      "sha256": "3e35a396c9be251058bfaf38d8545dc75ad9cd76054d205d118b5ffb605f0b72",
+      "reasons": [
+        "factory-warehouse.js asset reference"
+      ]
+    },
+    {
+      "path": "dist/assets/boss/npc-ink-reservoir-v1.png",
+      "bytes": 1099257,
+      "sha256": "f2e02f52689481015d8ec33dd2daed0cba116fb6d45b8e1c5bd4d22ac2164322",
+      "reasons": [
+        "npc-ink-reservoir.js asset reference"
+      ]
+    },
+    {
+      "path": "dist/assets/boss/npc-vending-frames-v1.png",
+      "bytes": 1194601,
+      "sha256": "17f897d463a2669c97df93ba891e26c6987db8cf03bf452cbf5cff8298ddb422",
+      "reasons": [
+        "npc-vending-art.js asset reference"
+      ]
+    },
+    {
+      "path": "dist/assets/boss/rocket-ammo-v1.png",
+      "bytes": 338453,
+      "sha256": "502ce954f87a832c7cef3c2ae304ba9438a4e2154242fee42b2da4dac4f8a93a",
+      "reasons": [
+        "weapon-raster.js asset reference"
+      ]
+    },
+    {
+      "path": "dist/assets/boss/sewer-aircraft-frames-v1.png",
+      "bytes": 1538540,
+      "sha256": "905dd99010ce2fe4c5f2a2b021401d3c96e80873716e5605c057e9bddefbeee4",
+      "reasons": [
+        "sewer-horde-art.js asset reference"
+      ]
+    },
+    {
+      "path": "dist/assets/boss/sewer-collapse-frames-v1.png",
+      "bytes": 1415712,
+      "sha256": "17698ed5755918af09fa016eb3d3ef65a378317d47d1a209a209020d63be53df",
+      "reasons": [
+        "sewer-horde-art.js asset reference"
+      ]
+    },
+    {
+      "path": "dist/assets/boss/sewer-flare-smoke-v2.png",
+      "bytes": 600010,
+      "sha256": "ae5eae49706fee265cd5f8d5547e80e3d0c03e84e2ca585406087a33ee9d98a5",
+      "reasons": [
+        "sewer-horde-art.js asset reference"
+      ]
+    },
+    {
+      "path": "dist/assets/boss/sewer-horde-room-v1.png",
+      "bytes": 2356378,
+      "sha256": "44096aee08842cb7a586afd1cf5ad743309b7931ae8e46a6d025dfd1fbeea5f8",
+      "reasons": [
+        "sewer-horde-art.js asset reference"
+      ]
+    },
+    {
+      "path": "dist/assets/boss/sewer-rubble-walls-v1.png",
+      "bytes": 1258145,
+      "sha256": "b00220d3027be933574553c9e0114e036b7049affbf3c82be153f02caa65a6e0",
+      "reasons": [
+        "sewer-horde-art.js asset reference"
+      ]
+    },
+    {
+      "path": "dist/assets/scenes/chapters-v1.png",
+      "bytes": 2641340,
+      "sha256": "5e0aab81217b388e5f29a5d74483a97b4b5270c6db2782666da20178c3c27b76",
+      "reasons": [
+        "runtime-loading.js asset reference",
+        "scene-art.js asset reference"
+      ]
+    },
+    {
+      "path": "dist/assets/scenes/chapters-v7.png",
+      "bytes": 3179599,
+      "sha256": "644e5a75aed184fb88e01697f3b24e728e084fee4584adc283b5f28cfd7db636",
+      "reasons": [
+        "scene-art.js asset reference"
+      ]
+    },
+    {
+      "path": "dist/assets/scenes/clinic-imagenation.png",
+      "bytes": 905658,
+      "sha256": "503f2541b1a53506141c9e1a3ceb50d32fea67651c3d41943232d395469b4bf0",
+      "reasons": [
+        "hub.js asset reference",
+        "runtime-loading.js asset reference"
+      ]
+    },
+    {
+      "path": "dist/assets/ui/evac-flare-marker-v1.png",
+      "bytes": 725557,
+      "sha256": "8e061022e0bda2dc80ede85042a27dfcd2a3c17e043eb1e0923be98c98b115c9",
+      "reasons": [
+        "room-fixtures.js asset reference",
+        "runtime-loading.js asset reference"
+      ]
+    },
+    {
+      "path": "dist/assets/ui/tactical-markers-v1.png",
+      "bytes": 541875,
+      "sha256": "04ea01212dc57c3b1c97b7e78a5140bb4e3288525ddd245e9f08e0c4e9f13bb9",
+      "reasons": [
+        "runtime-loading.js asset reference",
+        "tactical-hud.js asset reference"
+      ]
+    },
+    {
+      "path": "dist/assets/weapons/guns-v6.png",
+      "bytes": 899630,
+      "sha256": "6db82fa2e6f1f03af80e1b7f8c5cf01f1225cf850802fd247c2c5c5bda0712e2",
+      "reasons": [
+        "weapon-raster.js asset reference"
+      ]
+    },
+    {
+      "path": "dist/assets/weapons/handles-v6.png",
+      "bytes": 1026482,
+      "sha256": "884dbb02cd5cc25de615e56066a4dacff8619b4a0b981f4f5e04b556b6f26cc8",
+      "reasons": [
+        "weapon-raster.js asset reference"
+      ]
+    },
+    {
+      "path": "dist/assets/weapons/heads-v6.png",
+      "bytes": 1211087,
+      "sha256": "37f87fe0d0639a673faf3c3cb69d0d4272166b3c32e3372e708d221ae78f9702",
+      "reasons": [
+        "weapon-raster.js asset reference"
+      ]
+    },
+    {
+      "path": "dist/assets/weapons/magazines-v6.png",
+      "bytes": 899106,
+      "sha256": "5aaa88fd6da57ec8bae4d0114d47f76c47155b0eff2e34881d1a64c3e52791fe",
+      "reasons": [
+        "weapon-raster.js asset reference"
+      ]
+    },
+    {
+      "path": "dist/audio.js",
+      "bytes": 8818,
+      "sha256": "16b54c274667fe5b3346c9d4938953f6918c5b258b8e5368bf274c3cfca0bf97",
+      "reasons": [
+        "app.js ESM import"
+      ]
+    },
+    {
+      "path": "dist/belt-ui.css",
+      "bytes": 2124,
+      "sha256": "89d89a7ae2117ee928e3d8da6e1979a61762b3992eb625841f523246efc8d0ad",
+      "reasons": [
+        "belt-ui.js stylesheet"
+      ]
+    },
+    {
+      "path": "dist/belt-ui.js",
+      "bytes": 3394,
+      "sha256": "46ca2159d1ab06c69d3db17c09c6daf047eecfb8c2ed94897f0674a952730619",
+      "reasons": [
+        "app.js ESM import"
+      ]
+    },
+    {
+      "path": "dist/boss-chest.js",
+      "bytes": 1103,
+      "sha256": "bbf00dfdcbd0d4fe50281bcbcb2e0a52f283fac5083d289bd4b9ee6a94bc246c",
+      "reasons": [
+        "creation-art.js ESM import",
+        "runtime-loading.js ESM import"
+      ]
+    },
+    {
+      "path": "dist/chip-ground.js",
+      "bytes": 4067,
+      "sha256": "6d47626503523f16b81de90ac2274de3ec42ca9bb5a0e248af718b1591e187b4",
+      "reasons": [
+        "loot-art.js ESM import",
+        "progression-ui.js ESM import",
+        "world.js ESM import"
+      ]
+    },
+    {
+      "path": "dist/codex-ui.css",
+      "bytes": 5161,
+      "sha256": "9fd7c379bd369bf6112832e2496c75d04544b8be64fc54824f89cf2edc10d54c",
+      "reasons": [
+        "codex-ui.js stylesheet"
+      ]
+    },
+    {
+      "path": "dist/codex-ui.js",
+      "bytes": 16191,
+      "sha256": "4e07fa643746e8f6a16c392cc65d44330b2699c28266775f1db4380699a0b028",
+      "reasons": [
+        "app.js ESM import"
+      ]
+    },
+    {
+      "path": "dist/combat.js",
+      "bytes": 5561,
+      "sha256": "aad6f046a79d7209cb8512b7db0fe2c77e968be1fd806f15ef8074384dda11e0",
+      "reasons": [
+        "factory-boss.js ESM import",
+        "render.js ESM import",
+        "world.js ESM import"
+      ]
+    },
+    {
+      "path": "dist/creation-art.js",
+      "bytes": 7914,
+      "sha256": "ac33cac49a79ab0555cf92282dcea661b57c208dd170e96d475015add631210c",
+      "reasons": [
+        "app.js ESM import",
+        "belt-ui.js ESM import",
+        "render.js ESM import"
+      ]
+    },
+    {
+      "path": "dist/decor.js",
+      "bytes": 4573,
+      "sha256": "9068045f28f7990a4d27cda16ed9708c882739c0137ae3367d9efa6362b7a790",
+      "reasons": [
+        "render.js ESM import"
+      ]
+    },
+    {
+      "path": "dist/doudou-encounter.js",
+      "bytes": 4773,
+      "sha256": "97d64160a41065c70b3934225ec15c631ab9bacfd95f4993c6793052f711f56b",
+      "reasons": [
+        "progression-ui.js ESM import",
+        "world.js ESM import"
+      ]
+    },
+    {
+      "path": "dist/element-fx.js",
+      "bytes": 13382,
+      "sha256": "0f0288bec227ddca70b1d7c6f00d3093cbad668c93ffef5577eba204bc6b13ef",
+      "reasons": [
+        "factory-boss.js ESM import",
+        "render.js ESM import",
+        "world.js ESM import"
+      ]
+    },
+    {
+      "path": "dist/encounters.js",
+      "bytes": 10215,
+      "sha256": "8132b49813af43b739e6526bb9068b696dbb3bf853684e9d0937f446033978a1",
+      "reasons": [
+        "app.js ESM import",
+        "codex-ui.js ESM import",
+        "doudou-encounter.js ESM import",
+        "factory-boss.js ESM import",
+        "render.js ESM import",
+        "sewer-horde.js ESM import",
+        "tutorial.js ESM import",
+        "world.js ESM import"
+      ]
+    },
+    {
+      "path": "dist/enemy-art.js",
+      "bytes": 1811,
+      "sha256": "def3f74ae32c6124a4d7dde6f5536476e242e4f01fccf85a13e002aa8a16ba72",
+      "reasons": [
+        "codex-ui.js ESM import",
+        "render.js ESM import"
+      ]
+    },
+    {
+      "path": "dist/enemy-roster.js",
+      "bytes": 2515,
+      "sha256": "61db84dc1fe3038fb4cb234ea1a3574a8d4c14d9abdc34cf5c8f10d53c866c4a",
+      "reasons": [
+        "encounters.js ESM import",
+        "journey.js ESM import",
+        "world.js ESM import"
+      ]
+    },
+    {
+      "path": "dist/enemy-tactics.js",
+      "bytes": 4506,
+      "sha256": "c8c8d781396d5a5b48e0797befc87b6e8a4a2220ac3daae32904c97127f908a7",
+      "reasons": [
+        "encounters.js ESM import"
+      ]
+    },
+    {
+      "path": "dist/explosion-art.js",
+      "bytes": 946,
+      "sha256": "c5e35e03272a40d071354538703a9790d30b6bb44bf24c201e430cdfc5a30619",
+      "reasons": [
+        "factory-damage-art.js ESM import",
+        "factory-death-fx.js ESM import",
+        "render.js ESM import",
+        "runtime-loading.js ESM import"
+      ]
+    },
+    {
+      "path": "dist/factory-audio.js",
+      "bytes": 4078,
+      "sha256": "c8804eb6d7242bc7e66f13c3cb3cf49332be78f74ed6ea1c5e788ec7aee6813e",
+      "reasons": [
+        "audio.js ESM import"
+      ]
+    },
+    {
+      "path": "dist/factory-barracks-art.js",
+      "bytes": 2732,
+      "sha256": "3fb06aac54e2ff5621df616237fd849456945efe3559a20be79a432e95bc2756",
+      "reasons": [
+        "render.js ESM import",
+        "runtime-loading.js ESM import"
+      ]
+    },
+    {
+      "path": "dist/factory-boss-art.js",
+      "bytes": 12096,
+      "sha256": "f624fb0b1a05e2bfa60ee839db6a1b26f8ee64e4ac160b347b0476bac4283835",
+      "reasons": [
+        "factory-boss.js ESM import",
+        "render.js ESM import",
+        "runtime-loading.js ESM import"
+      ]
+    },
+    {
+      "path": "dist/factory-boss.js",
+      "bytes": 25515,
+      "sha256": "b200a2f19519104ac954755de78197a7f4ca8bac524a28acb20992a98096ba57",
+      "reasons": [
+        "world.js ESM import"
+      ]
+    },
+    {
+      "path": "dist/factory-damage-art.js",
+      "bytes": 6694,
+      "sha256": "655aeff28ac13970ef207874654a40cada4ed145e84ed78d89d561208872e433",
+      "reasons": [
+        "factory-boss-art.js ESM import"
+      ]
+    },
+    {
+      "path": "dist/factory-death-fx.js",
+      "bytes": 6764,
+      "sha256": "f19085e61e25788cd090f501bbec98a0582cc45dfd01120b0b9180677ef3ef0c",
+      "reasons": [
+        "app.js ESM import",
+        "factory-boss-art.js ESM import"
+      ]
+    },
+    {
+      "path": "dist/factory-foreground.js",
+      "bytes": 422,
+      "sha256": "daf5cba0f7686df0c4bd937ae72cd595696c6f69f4b29b6ce8301667046a24c6",
+      "reasons": [
+        "render.js ESM import"
+      ]
+    },
+    {
+      "path": "dist/factory-gate-sparks.js",
+      "bytes": 1741,
+      "sha256": "1937cf416a120fddb391c57b5c99c7800ef05ee0c4023103e4c4d00b06c746ec",
+      "reasons": [
+        "factory-boss-art.js ESM import",
+        "field-art.js ESM import"
+      ]
+    },
+    {
+      "path": "dist/factory-rig.js",
+      "bytes": 25215,
+      "sha256": "9db9796d4e02501c691952d3fdc70822a0b985bd866f8574616577f6f05feb68",
+      "reasons": [
+        "factory-boss-art.js ESM import",
+        "factory-boss.js ESM import"
+      ]
+    },
+    {
+      "path": "dist/factory-scrap-walls.js",
+      "bytes": 2547,
+      "sha256": "7de800d22699f028174bdf3691432e1436824abd4ea96986209978c709b683f0",
+      "reasons": [
+        "factory-boss.js ESM import",
+        "field-art.js ESM import",
+        "render.js ESM import",
+        "runtime-loading.js ESM import"
+      ]
+    },
+    {
+      "path": "dist/factory-targets.js",
+      "bytes": 917,
+      "sha256": "314dfaeef7b733595428f013d7203737fad9b066a588772f595167e401ded687",
+      "reasons": [
+        "factory-boss.js ESM import",
+        "world.js ESM import"
+      ]
+    },
+    {
+      "path": "dist/factory-warehouse.js",
+      "bytes": 2002,
+      "sha256": "e48fe1ddbe9ccec2de9f3408fea16bcec98c292321c6984ae7283796025bb87c",
+      "reasons": [
+        "render.js ESM import",
+        "runtime-loading.js ESM import"
+      ]
+    },
+    {
+      "path": "dist/field-art.js",
+      "bytes": 1890,
+      "sha256": "dc0dddc14cfc578a00784816afbc30242f5df6a9c138a636c1d049673d2efabf",
+      "reasons": [
+        "render.js ESM import"
+      ]
+    },
+    {
+      "path": "dist/forge-ui.css",
+      "bytes": 5156,
+      "sha256": "67b32881a532fbc6e3319d106d27e781af3855d6c79d48c85d224c181afced4a",
+      "reasons": [
+        "progression.css CSS reference"
+      ]
+    },
+    {
+      "path": "dist/forge-ui.js",
+      "bytes": 3530,
+      "sha256": "ae0b1c7e08fc9d4f66fabbe1ed9e11d6f104acc7412ebcd86642bd189fdd3b73",
+      "reasons": [
+        "app.js ESM import"
+      ]
+    },
+    {
+      "path": "dist/gear.js",
+      "bytes": 6929,
+      "sha256": "f9a4b6e9a653550d06d02fb103317ebefa29c7b534b3e41d86fc2a7323ed379b",
+      "reasons": [
+        "app.js ESM import",
+        "belt-ui.js ESM import",
+        "chip-ground.js ESM import",
+        "codex-ui.js ESM import",
+        "doudou-encounter.js ESM import",
+        "forge-ui.js ESM import",
+        "guardian-reward.js ESM import",
+        "guardian-ui.js ESM import",
+        "loot-art.js ESM import",
+        "model.js ESM import",
+        "progression-ui.js ESM import",
+        "tactical-hud.js ESM import",
+        "throw-sidearm.js ESM import",
+        "tutorial.js ESM import",
+        "world.js ESM import"
+      ]
+    },
+    {
+      "path": "dist/guardian-reward.js",
+      "bytes": 5377,
+      "sha256": "43c1d8d94e1723208fc12cf22f69b9ed2d2928ca4afb08f5d7fb05a21a2c0357",
+      "reasons": [
+        "app.js ESM import",
+        "guardian-ui.js ESM import",
+        "world.js ESM import"
+      ]
+    },
+    {
+      "path": "dist/guardian-ui.js",
+      "bytes": 2416,
+      "sha256": "4ce28ee7c8cac9c07162059936c062df571a489dce9b5ab2a36e4fd3ea7b9f1b",
+      "reasons": [
+        "app.js ESM import"
+      ]
+    },
+    {
+      "path": "dist/gun-ballistics.js",
+      "bytes": 816,
+      "sha256": "63ce1e9043bb93bf580713474c55cde9395cd34292301de9ab3a1d6194fb332e",
+      "reasons": [
+        "forge-ui.js ESM import",
+        "model.js ESM import",
+        "vendor/core.js ESM import"
+      ]
+    },
+    {
+      "path": "dist/hammer-fx.js",
+      "bytes": 3311,
+      "sha256": "5a2de01846097e0da1b304780c91e0dffad587d83a41f3b7e0fbf8b1a5ff8145",
+      "reasons": [
+        "render.js ESM import"
+      ]
+    },
+    {
+      "path": "dist/held-weapon.js",
+      "bytes": 5233,
+      "sha256": "a20df88b66ca7bc448d7e315c3c0989dffe665dfba7208689298a1ddb68ebd85",
+      "reasons": [
+        "combat.js ESM import",
+        "element-fx.js ESM import",
+        "render.js ESM import",
+        "vendor/core.js ESM import"
+      ]
+    },
+    {
+      "path": "dist/hub-model.js",
+      "bytes": 1237,
+      "sha256": "21132726d0c5dcb1c5fd8c799063cdf829be15f42c2bae9426e2d71e26bf2306",
+      "reasons": [
+        "app.js ESM import"
+      ]
+    },
+    {
+      "path": "dist/hub.js",
+      "bytes": 3533,
+      "sha256": "1594f002e68c4503b85668300ba6e32bc9faa2ad76272f516defd128010a963c",
+      "reasons": [
+        "app.js ESM import"
+      ]
+    },
+    {
+      "path": "dist/index.html",
+      "bytes": 10499,
+      "sha256": "2c44c7c2b647afb14a4ae16deaeb797bf005fab23cfdb6d958dd57f0947f573c",
+      "reasons": [
+        "formal game entry"
+      ]
+    },
+    {
+      "path": "dist/journey.js",
+      "bytes": 3644,
+      "sha256": "0b7dc11892686971b3f5718c32e1752376c388aaa075ed1f7a550a02b0cf72a8",
+      "reasons": [
+        "render.js ESM import",
+        "world.js ESM import"
+      ]
+    },
+    {
+      "path": "dist/loading.js",
+      "bytes": 10697,
+      "sha256": "5e66b67119e556920abf9566e01bb71a8f88e27247a26df8aa0863218db4d25b",
+      "reasons": [
+        "app.js ESM import"
+      ]
+    },
+    {
+      "path": "dist/loadout.js",
+      "bytes": 3340,
+      "sha256": "9f98495cdc1db7db5d0187e083fe645ce5959541191c13005120d9931f288ea8",
+      "reasons": [
+        "app.js ESM import",
+        "belt-ui.js ESM import",
+        "progression-ui.js ESM import",
+        "throw-sidearm.js ESM import",
+        "tutorial.js ESM import",
+        "world.js ESM import"
+      ]
+    },
+    {
+      "path": "dist/loot-art.js",
+      "bytes": 4145,
+      "sha256": "7542f3867375fa62d6dd47f0c1911f53fac6d7578a0e4699178f97bd6f9f761b",
+      "reasons": [
+        "doudou-encounter.js ESM import",
+        "factory-boss.js ESM import",
+        "field-art.js ESM import",
+        "world.js ESM import"
+      ]
+    },
+    {
+      "path": "dist/model.js",
+      "bytes": 8816,
+      "sha256": "bdac7c1b4df9ec36f03bd66b36b76685b23f83f51bcc347124d0752edfaa5d64",
+      "reasons": [
+        "app.js ESM import",
+        "codex-ui.js ESM import",
+        "encounters.js ESM import",
+        "factory-boss.js ESM import",
+        "forge-ui.js ESM import",
+        "guardian-reward.js ESM import",
+        "journey.js ESM import",
+        "tutorial.js ESM import",
+        "world.js ESM import"
+      ]
+    },
+    {
+      "path": "dist/music.js",
+      "bytes": 9351,
+      "sha256": "66ae0029926d58a6b6b386f972c20a1d7c67fcd676f025805bbf4225d642a2f0",
+      "reasons": [
+        "audio.js ESM import"
+      ]
+    },
+    {
+      "path": "dist/navigation.js",
+      "bytes": 1668,
+      "sha256": "ed2d195bfd3354824397512633432a02c348d368ad519a02329fb5dd847c9ce4",
+      "reasons": [
+        "encounters.js ESM import",
+        "enemy-tactics.js ESM import"
+      ]
+    },
+    {
+      "path": "dist/npc-ink-reservoir.js",
+      "bytes": 1003,
+      "sha256": "2085429ede83faf07e42827ba6bee0c23f60069773f9d3789a6336cd2890cdc1",
+      "reasons": [
+        "field-art.js ESM import",
+        "runtime-loading.js ESM import"
+      ]
+    },
+    {
+      "path": "dist/npc-vending-art.js",
+      "bytes": 2862,
+      "sha256": "149f63e6a60f30a0f29284b145a0e57900b51c781f7fc3b7f875c183d08a8dc5",
+      "reasons": [
+        "field-art.js ESM import",
+        "runtime-loading.js ESM import"
+      ]
+    },
+    {
+      "path": "dist/progression-ui.js",
+      "bytes": 23089,
+      "sha256": "548f707b9bebb2c41702264451be753fd195acb105f1680efc8512edc06a0917",
+      "reasons": [
+        "app.js ESM import",
+        "guardian-ui.js ESM import"
+      ]
+    },
+    {
+      "path": "dist/progression.css",
+      "bytes": 15915,
+      "sha256": "bb6fa0c9c4aa13f8f4e5c9dc0f30ef0279c345ca4576302d26b21ec49d1f1bda",
+      "reasons": [
+        "index.html HTML reference"
+      ]
+    },
+    {
+      "path": "dist/render.js",
+      "bytes": 32225,
+      "sha256": "d8dac93295e89848b10a6695d42f59129796434ec19ec722c23bb8a6805aaac3",
+      "reasons": [
+        "app.js ESM import"
+      ]
+    },
+    {
+      "path": "dist/rocket-projectile.js",
+      "bytes": 2887,
+      "sha256": "e889238edfc3c7439c9bf4a23bff8777fca762939f2e82174c78e131efb10e14",
+      "reasons": [
+        "vendor/core.js ESM import"
+      ]
+    },
+    {
+      "path": "dist/room-exit.js",
+      "bytes": 537,
+      "sha256": "e6b9ce4c4f42b44adcd352f34f53147a3406d315b4e93903b0c57550b81594eb",
+      "reasons": [
+        "room-fixtures.js ESM import",
+        "sewer-horde-art.js ESM import",
+        "sewer-horde.js ESM import",
+        "tactical-hud.js ESM import",
+        "world.js ESM import"
+      ]
+    },
+    {
+      "path": "dist/room-fixtures.js",
+      "bytes": 3122,
+      "sha256": "1e18209687b1a221a890a6615043586187f5a452e73a31db975b3c7004a20597",
+      "reasons": [
+        "tactical-hud.js ESM import"
+      ]
+    },
+    {
+      "path": "dist/runtime-loading.js",
+      "bytes": 3358,
+      "sha256": "12f3ce925c8ba369523eb5c841993d6dc6e682edb6c2192784b943bac43508cc",
+      "reasons": [
+        "app.js ESM import"
+      ]
+    },
+    {
+      "path": "dist/scene-art.js",
+      "bytes": 2093,
+      "sha256": "a74f88d09f20cd444708701f2da0baf3bffe57cdaec2be696798a9f454d6ef56",
+      "reasons": [
+        "journey.js ESM import",
+        "runtime-loading.js ESM import"
+      ]
+    },
+    {
+      "path": "dist/scene-image.js",
+      "bytes": 833,
+      "sha256": "3bb930e44148d93fe1fdc90ac2c96653f7db7e369567afd01539c75f478fb71a",
+      "reasons": [
+        "scene-art.js ESM import"
+      ]
+    },
+    {
+      "path": "dist/sewer-horde-art.js",
+      "bytes": 9823,
+      "sha256": "8b8b9e06ce4d484b245d970296028ec3955ea19be7c1fd233698303ddf882e8a",
+      "reasons": [
+        "app.js ESM import",
+        "render.js ESM import",
+        "runtime-loading.js ESM import"
+      ]
+    },
+    {
+      "path": "dist/sewer-horde-audio.js",
+      "bytes": 2766,
+      "sha256": "2f40d4a162de21a223653e6d5c6f20e7e33c553d1fe5595f78b778324f7b15fa",
+      "reasons": [
+        "audio.js ESM import"
+      ]
+    },
+    {
+      "path": "dist/sewer-horde.js",
+      "bytes": 9387,
+      "sha256": "904905441e3a3998d663f3ea73dc6864bf48aa4f9cdec6d3e2a7c690d9a79c4b",
+      "reasons": [
+        "app.js ESM import",
+        "world.js ESM import"
+      ]
+    },
+    {
+      "path": "dist/sewer-movement-audio.js",
+      "bytes": 5565,
+      "sha256": "0b940f973b7f0fcf7da7a9c51d7c1c6a33ffd1cd4a518ee97fb8f6a94a964adc",
+      "reasons": [
+        "audio.js ESM import",
+        "sewer-horde-audio.js ESM import"
+      ]
+    },
+    {
+      "path": "dist/sprite-rig.js",
+      "bytes": 6814,
+      "sha256": "1fac35e51258299e3873696bc6ba8c9e8c471e35e945fd3b52c4860dfe9af252",
+      "reasons": [
+        "actors.js ESM import"
+      ]
+    },
+    {
+      "path": "dist/stat-icons.js",
+      "bytes": 2165,
+      "sha256": "2b13f290c8e5a39e9be6beee706e3787999bf167c58a03641e15f26f1b2561bf",
+      "reasons": [
+        "forge-ui.js ESM import",
+        "guardian-ui.js ESM import",
+        "progression-ui.js ESM import"
+      ]
+    },
+    {
+      "path": "dist/status-icons.js",
+      "bytes": 2194,
+      "sha256": "f7877723c8a67d781ce355bed6ed9768045c17473342517d7c70cd4f6559a4ca",
+      "reasons": [
+        "app.js ESM import"
+      ]
+    },
+    {
+      "path": "dist/style.css",
+      "bytes": 6974,
+      "sha256": "65127a1992023e500875a604a3bc5967e267ce9ab9a4dbd3f1858fbc90d6e539",
+      "reasons": [
+        "index.html HTML reference"
+      ]
+    },
+    {
+      "path": "dist/sword-combo.js",
+      "bytes": 727,
+      "sha256": "323335b1e0a89c447a6d7b9096f02612c54241798bf417b11dbeb412a393b484",
+      "reasons": [
+        "world.js ESM import"
+      ]
+    },
+    {
+      "path": "dist/sword-fx.js",
+      "bytes": 1485,
+      "sha256": "9078d0fc6e85be55493357800cffd6b7b9bfec93a7b8ac74cfd1736d017090fc",
+      "reasons": [
+        "render.js ESM import"
+      ]
+    },
+    {
+      "path": "dist/tactical-hud.js",
+      "bytes": 6994,
+      "sha256": "846dbef4a80af23e6b85fac8a0761762a2b136debdd93b202f7bd7b24245013e",
+      "reasons": [
+        "app.js ESM import"
+      ]
+    },
+    {
+      "path": "dist/throw-sidearm.js",
+      "bytes": 4291,
+      "sha256": "b3af6ce18a947e3c59c7d874192a39d3d94f816d69447acd4c551eb34a1c57b6",
+      "reasons": [
+        "app.js ESM import",
+        "forge-ui.js ESM import",
+        "progression-ui.js ESM import",
+        "render.js ESM import",
+        "vendor/core.js ESM import",
+        "world.js ESM import"
+      ]
+    },
+    {
+      "path": "dist/timing.js",
+      "bytes": 224,
+      "sha256": "4fea3c4c7f28dedcc4740c73a0926de00c9f32b65e412bf3218144737f89354b",
+      "reasons": [
+        "app.js ESM import"
+      ]
+    },
+    {
+      "path": "dist/tutorial-art.js",
+      "bytes": 1955,
+      "sha256": "fca0bb3400902de677340e84297b8516560b61052f69b97355045a45a398b46b",
+      "reasons": [
+        "app.js ESM import",
+        "hub.js ESM import"
+      ]
+    },
+    {
+      "path": "dist/tutorial.js",
+      "bytes": 18733,
+      "sha256": "4d53c8651a021795391f5e2be54989aeb08caa3b99266317ad2572e679c05f07",
+      "reasons": [
+        "app.js ESM import"
+      ]
+    },
+    {
+      "path": "dist/vendor/core.js",
+      "bytes": 30421,
+      "sha256": "91c459a3565ced40bec3cb37685eaea84ca6a11273e93effde387eec722c32ef",
+      "reasons": [
+        "app.js ESM import",
+        "combat.js ESM import",
+        "render.js ESM import",
+        "world.js ESM import"
+      ]
+    },
+    {
+      "path": "dist/weapon-art.js",
+      "bytes": 20447,
+      "sha256": "f6e4da06e70839405056ed684c318a0a48ddb61b2ea2cb9052133338ae8f3cf5",
+      "reasons": [
+        "app.js ESM import",
+        "codex-ui.js ESM import",
+        "render.js ESM import",
+        "runtime-loading.js ESM import",
+        "tutorial.js ESM import"
+      ]
+    },
+    {
+      "path": "dist/weapon-assembly.js",
+      "bytes": 8608,
+      "sha256": "64198566583c743cc512434ff86b39fb137cda216c5ceefc91c5c25a62ad407a",
+      "reasons": [
+        "app.js ESM import",
+        "tutorial.js ESM import",
+        "weapon-raster.js ESM import"
+      ]
+    },
+    {
+      "path": "dist/weapon-raster.js",
+      "bytes": 2282,
+      "sha256": "e27bd1ffc468a83a61be5f67840bdabb766fac2a40422b41b8b23d375c19aba1",
+      "reasons": [
+        "runtime-loading.js ESM import",
+        "weapon-art.js ESM import"
+      ]
+    },
+    {
+      "path": "dist/world.js",
+      "bytes": 23210,
+      "sha256": "fd828e94b4cbee31ec2db2e207ff334bff5e697283bc42bf1ffe9f705cab0e0b",
+      "reasons": [
+        "app.js ESM import",
+        "tutorial.js ESM import"
+      ]
+    },
+    {
+      "path": "docs/BOSS-IMPLEMENTATION.md",
+      "bytes": 9453,
+      "sha256": "c8c972fe2b6e501ecdf9d5a1e804983967980c4b6280586efe1a96b7e190c8b2"
+    },
+    {
+      "path": "docs/CHIP-BALANCE.md",
+      "bytes": 5911,
+      "sha256": "e533844614982d31072289c8fe69538941dbb1efa5ecfdc11e36873513a4fd47"
+    },
+    {
+      "path": "docs/THROW-SIDEARM.md",
+      "bytes": 1464,
+      "sha256": "a7af216a585f27a7f3b71c1becb6f97c15632ccfe2e155780ba5b062c2eb26c9"
+    },
+    {
+      "path": "docs/asset-provenance/actors/ANIMATION-PROMPTS.json",
+      "bytes": 29769,
+      "sha256": "93c0e56035b0fbb6eee30b5719bca26408973953cef742c24312acc29c6b03df"
+    },
+    {
+      "path": "docs/asset-provenance/actors/ASSET-PROMPTS.txt",
+      "bytes": 9266,
+      "sha256": "8288b77cd0093f65459f2e7e7d73a1ed3b0e84b9a9bd0b08ba733e2b3f150415"
+    },
+    {
+      "path": "docs/asset-provenance/audio/EP16-LOOP-SOURCE.txt",
+      "bytes": 1963,
+      "sha256": "2c3267ccc6ee02f8497130d57e6b4569434d2c2e8785e8bb9f5abe75b5ba716d"
+    },
+    {
+      "path": "docs/asset-provenance/audio/FACTORY-ORIGINAL-AUDIO.txt",
+      "bytes": 5855,
+      "sha256": "63cbea9562e4b30b4e89108ece5da6736eebbb75449d28ff9736f7ab3bafc34a"
+    },
+    {
+      "path": "docs/asset-provenance/audio/IMPACTS-HORDE-SOURCE.txt",
+      "bytes": 2718,
+      "sha256": "c793b9f8c94bab70bf90206124c65d5c023724f81d712a5670ed57e9069d0b94"
+    },
+    {
+      "path": "docs/asset-provenance/audio/LICENSE-Kenney.txt",
+      "bytes": 571,
+      "sha256": "a9767b25c3533f69d03af136480efad08efba19a9f0d89616992b34c79fd6186"
+    },
+    {
+      "path": "docs/asset-provenance/audio/LICENSE-RPG.txt",
+      "bytes": 477,
+      "sha256": "6f12f89bf8d1cc417b25afd1f8e6d9560b2b1d1ac2b175cf4ee9c377e180783d"
+    },
+    {
+      "path": "docs/asset-provenance/audio/MECHANICAL-SFX.txt",
+      "bytes": 1026,
+      "sha256": "bfaa824a243f074a60a44b91797c2c3814400667e87a8f2c2b48e9ce72d23b6a"
+    },
+    {
+      "path": "docs/asset-provenance/audio/ORIGINAL-MUSIC.txt",
+      "bytes": 1492,
+      "sha256": "f8381d8ae90417f4f86065cabddeef8395b568b9169a11c3f125ca94f1893420"
+    },
+    {
+      "path": "docs/asset-provenance/audio/PLAYER-IMPACTS.txt",
+      "bytes": 1617,
+      "sha256": "2f622010902c212882284f7b81ddae95ef44379c46b04ba2bbb434037afeec9f"
+    },
+    {
+      "path": "docs/asset-provenance/audio/PORTAL-AUDIO.txt",
+      "bytes": 467,
+      "sha256": "8c2d9502b0b39789cb774dbe2673cb7a9220f4c1dcefe2e92e620d88e5f75850"
+    },
+    {
+      "path": "docs/asset-provenance/audio/SEWER-EP15-REMIX-V2-SOURCE.json",
+      "bytes": 5266,
+      "sha256": "3741932eeee279a415fd6bada64f31cc39954c2b29d320924868a37dc0286d97"
+    },
+    {
+      "path": "docs/asset-provenance/audio/SEWER-EP15-REMIX-V2-SOURCE.txt",
+      "bytes": 2228,
+      "sha256": "1928e2f3fff4a4614495d098ab84d0080fd38bb10e659bd9bba8f64c57d6c2bb"
+    },
+    {
+      "path": "docs/asset-provenance/audio/SEWER-EP15-SOURCE.json",
+      "bytes": 1978,
+      "sha256": "f18f8cae1be4af4dcea140eeea8fd8960e903bc2504e6fff6c47e9567dd13338"
+    },
+    {
+      "path": "docs/asset-provenance/audio/SEWER-EP15-SOURCE.txt",
+      "bytes": 1614,
+      "sha256": "02319aad886b76dece101a4d4e3496226a5ed948c59123e86ae27140b32c1fd2"
+    },
+    {
+      "path": "docs/asset-provenance/audio/SEWER-PHASE2-INTRO-LOOP-V3-SOURCE.json",
+      "bytes": 5059,
+      "sha256": "b2e8ac2711035313b68108f4d9681ad5dfee7154df446cd92321b0916177d4be"
+    },
+    {
+      "path": "docs/asset-provenance/audio/SEWER-PHASE2-INTRO-LOOP-V3-SOURCE.txt",
+      "bytes": 1651,
+      "sha256": "662b87135afabe207b22b78e00f3f9af303136bde4c4729db9bba8d0fccbff04"
+    },
+    {
+      "path": "docs/asset-provenance/audio/SOURCES.txt",
+      "bytes": 496,
+      "sha256": "de75c7cbb78694b2996333a7a3f811003660e0e418bb104f69c0bdd6745a0327"
+    },
+    {
+      "path": "docs/asset-provenance/audio/WEAPON-ATTACKS-V2.txt",
+      "bytes": 2239,
+      "sha256": "0ebe7c15fbcc01e7ea6419aadcdf6ca2d7d0b789ad7e234f23cdf9fd4754f8d4"
+    },
+    {
+      "path": "docs/asset-provenance/audio/ink-factory-ep16-cable-loop.json",
+      "bytes": 2818,
+      "sha256": "9e1378ced22df47d7d223a0c9292b75776a91300ba5f3a867cda80ba12fe2ea0"
+    },
+    {
+      "path": "docs/asset-provenance/boss/BARRACKS-PROMPT.txt",
+      "bytes": 3282,
+      "sha256": "5051303eb9d48db3b66d4d23249ef71322d718dec4551884b0d1d37218cc28c8"
+    },
+    {
+      "path": "docs/asset-provenance/boss/FACTORY-RASTER-PROMPTS.txt",
+      "bytes": 1806,
+      "sha256": "f84bee5d35704228bb225887ae8dd01551f68894f43401d30bc215c0b1d96fad"
+    },
+    {
+      "path": "docs/asset-provenance/boss/FINAL-WRECK-PROMPT.txt",
+      "bytes": 1811,
+      "sha256": "b73dd929922276a6223aa43de20652405d6c7edf5d4ed37c77a582b78c3b2211"
+    },
+    {
+      "path": "docs/asset-provenance/boss/FLARE-SMOKE-V2-PROMPT.txt",
+      "bytes": 1025,
+      "sha256": "08b201d212bf4dfe4193b7f3b95204bcf48b1858e26d2cf1cee9f1142eb8a792"
+    },
+    {
+      "path": "docs/asset-provenance/boss/GATE-SPARKS-PROMPT.txt",
+      "bytes": 2325,
+      "sha256": "539039bea71d077c72a5e38bf44b6317a6450e3fd552a038eb4e7dd5704ed323"
+    },
+    {
+      "path": "docs/asset-provenance/boss/INK-RESERVOIR-PROMPT.txt",
+      "bytes": 917,
+      "sha256": "a670b64533e14b444280206ea1de131d1500eae43752e4c943325ce1a0f13b52"
+    },
+    {
+      "path": "docs/asset-provenance/boss/README.txt",
+      "bytes": 182,
+      "sha256": "5c7dd6295f160179f02b9082007dd22e59808aba5c3c269577e7d25e032bd6f2"
+    },
+    {
+      "path": "docs/asset-provenance/boss/RED-CHEST-PROMPT.txt",
+      "bytes": 747,
+      "sha256": "93c7747d3d4451d6c77d8ce6aa74dc2ee01c83d93abcaa5c3e2ba277b85ab4f8"
+    },
+    {
+      "path": "docs/asset-provenance/boss/RIG-ASSETS.txt",
+      "bytes": 994,
+      "sha256": "b53349fcb4bc6ae28290eb18c47818b64c6bb99ee21ef57150028dc5395953b5"
+    },
+    {
+      "path": "docs/asset-provenance/boss/RIG-PROMPTS-v2.txt",
+      "bytes": 3899,
+      "sha256": "baccf05b56a07ce4f95f913edf5f4587cb4a9d08ea2b9299bf7572dab76ae6e2"
+    },
+    {
+      "path": "docs/asset-provenance/boss/RIG-PROMPTS.txt",
+      "bytes": 4203,
+      "sha256": "cd67286353d7d4eb2062e7b0a7f31fe3f1d6d48d569a7588b8551bb59a62f67c"
+    },
+    {
+      "path": "docs/asset-provenance/boss/ROBOT-SCRAP-WALLS-PROMPT.txt",
+      "bytes": 2482,
+      "sha256": "89cbbf565816c2e19666a7a4deb0960d624a2efa5971d46f7c605d3971ffcf35"
+    },
+    {
+      "path": "docs/asset-provenance/boss/ROCKET-ASSET.txt",
+      "bytes": 404,
+      "sha256": "c068cd8ef2f2e5546232603fed4a23bb1f2e55c53b2cabfb5a45f12547cc8bf5"
+    },
+    {
+      "path": "docs/asset-provenance/boss/SEWER-HORDE-PROMPTS.txt",
+      "bytes": 8788,
+      "sha256": "7a339d8b34713b0cad8fa38ac4f79e06d7044a5adceda0133bfdaa833a3a6679"
+    },
+    {
+      "path": "docs/asset-provenance/boss/TRAINING-EXPLOSION-PROMPTS.txt",
+      "bytes": 1196,
+      "sha256": "ea76763c9fb633328f406b585559b5bd0d834db21dca9c36981d84712b5e2786"
+    },
+    {
+      "path": "docs/asset-provenance/boss/VENDING-PROMPT.txt",
+      "bytes": 2591,
+      "sha256": "f76e91891d231f1effab8599451cbee91ead46ad02c73ef1d725870b0ac34ce8"
+    },
+    {
+      "path": "docs/asset-provenance/boss/WAREHOUSE-PROMPTS.txt",
+      "bytes": 4862,
+      "sha256": "5339a735316ad6b21f608c1a9cd4e050cadb8e6a8d19fc6b491f2e4021072005"
+    },
+    {
+      "path": "docs/asset-provenance/scenes/ASPECT-POLICY.txt",
+      "bytes": 1480,
+      "sha256": "71a6efaa0baf860986c1778ea58e92ecd463f1c7b01a0372cb97d51cffd74251"
+    },
+    {
+      "path": "docs/asset-provenance/scenes/CHAPTER-PROMPT.txt",
+      "bytes": 348,
+      "sha256": "4a8350516f080bc165b4a8cb0c934d9adbdb5b597efead6c4ece6f3c2d5fd8e3"
+    },
+    {
+      "path": "docs/asset-provenance/scenes/CHAPTER-V7-PROMPT.txt",
+      "bytes": 1198,
+      "sha256": "84841eec0e71cd1f35b7b6df6f4f97f97eaf74d8c9e293fabce1a5f178f7d638"
+    },
+    {
+      "path": "docs/asset-provenance/ui/EVAC-MARKER-PROMPT.txt",
+      "bytes": 841,
+      "sha256": "81a94848d6c48b11cdc646b36b702539d7e7ebcc6ef7c65207871487828a33cb"
+    },
+    {
+      "path": "docs/asset-provenance/weapons/ELEMENT-FX-SOURCE.txt",
+      "bytes": 1049,
+      "sha256": "2209a4fed8cd57e086a5145d165887408ea836e9a25043d780e766305ae4d352"
+    },
+    {
+      "path": "docs/asset-provenance/weapons/RASTER-ASSETS.txt",
+      "bytes": 1191,
+      "sha256": "7de9dc28641e3e1c375ddefa4dbc33557ad89dabfe60424ccc4f62071cb962a7"
+    },
+    {
+      "path": "docs/asset-provenance/weapons/README.txt",
+      "bytes": 153,
+      "sha256": "86b4dd84ebea2659e4881c630233e1ca441c80f8010adafb1215110813e6f16c"
+    },
+    {
+      "path": "package-lock.json",
+      "bytes": 236,
+      "sha256": "dd26017449ba0e90e305341bbfa1b468b0b34156401136a513cf0c12cca1957c"
+    },
+    {
+      "path": "package.json",
+      "bytes": 356,
+      "sha256": "7020faa52066b50a60ef5fc2d16cf312e8552ec33e580c3ffaa04c61e7a66300"
+    },
+    {
+      "path": "scripts/build-site.mjs",
+      "bytes": 931,
+      "sha256": "b0a4fc0b67abf13f6c92c56a26d6b925b0b82f282b33fb4329bd10f119a501f7"
+    },
+    {
+      "path": "scripts/check-syntax.mjs",
+      "bytes": 883,
+      "sha256": "c953a405d316f28a03b213018e3c7eeed7bf8c956cf6b9da2aa2ab536b73bbe5"
+    },
+    {
+      "path": "server.mjs",
+      "bytes": 1383,
+      "sha256": "ee60e6d278a63571e8ed934435c34fdbb906de162d57369d70ca4127faef28d4"
+    }
+  ]
+}

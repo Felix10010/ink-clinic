@@ -1,0 +1,171 @@
+{
+  "version": "0.6.0",
+  "date": "2026-11-26",
+  "tool": "built-in image_gen",
+  "transparent_background": true,
+  "hero": {
+    "active": "hero-ink-walk-v9.png",
+    "columns": 8,
+    "rows": 4,
+    "logicalHeight": 32,
+    "gameHeight": 44,
+    "prompt": "Production PIXEL GAME WALK CYCLE ATLAS. EXACT EIGHT COLUMNS x FOUR ROWS =32 full-body frames. A NEW NON-HUMAN INK CREATURE protagonist for a cyberpunk forging roguelike. Body is living glossy midnight-black ink, not a human, not a person in costume. Compact 2-heads-tall silhouette, oversized rounded ink-drop head with two little asymmetrical ink-flame tips, TWO bright mint-cyan eyes only. Lower face covered by a small dark teal ink-resistant respirator plate with one orange clasp; NO white mask, NO skin, nose, mouth, ears, hair, human face, jacket, realistic hands or human legs. Small squat droplet torso with a simple orange utility strap, one compact brass cybernetic forearm featuring four cyan chip sockets, other hand a rounded ink blob. Feet are two short soft ink-puddle lobes, not boots. Orange goggles perched on head as small mechanic accessory. Cute mischievous nonhuman living ink silhouette. Palette dark navy/teal, turquoise eyes, orange strap, brass arm. Coarse authentic 24x32 logical-pixel sprite, crisp square clusters, chunky dark outline, no soft painting.\nEach ROW is one exact direction, all 8 frames in that row have same camera: row1 FRONT, row2 LEFT, row3 BACK, row4 RIGHT. Each row is an eight-frame short quick WALK/RUN LOOP: alternate left/right puddle feet, obvious lifted stubby foot, torso tiny squash/stretch, opposing brass/ink arm swing, head bob at most one logical pixel. Frame1 neutral/contact, frame2 down, frame3 passing left lift, frame4 up, frame5 opposite contact, frame6 down, frame7 passing right lift, frame8 up. No long strides, no long legs, no rotating whole body. Maintain exact identity/scale and aligned contact ground line. Entire sprite stays comfortably inside its own equal cell with generous transparent gutters and NO overlap with adjacent cells. TRUE TRANSPARENT ALPHA background, no floor, shadows, background color, labels, text, grid, weapons or extra characters.",
+    "identity": "Nonhuman ink creature, teal lower-face covering, cyan eyes, orange goggles/strap, brass implant forearm.",
+    "superseded": "Earlier white-mask and human concepts are inactive; originals retained."
+  },
+  "movement": [
+    {
+      "id": "biological",
+      "ref": "biological-v4.png",
+      "prompt": "Production PIXEL GAME MOVEMENT ATLAS. EXACTLY 4 columns x 2 rows, eight full-body frames in sequential reading order. Same character, identical identity, colors, camera, scale and aligned groundline every cell. Real eight-pose walk cycle: left contact, down, passing with trailing knee bent, up, right contact, down, passing, up; alternate thighs/calves/feet and opposite arm swings. Three-quarter front game camera, facing slightly right, no direction change. Transparent gutters, no overlaps or cropping, no text, grid, floor/shadows/background. TRUE alpha. Authentic hard square pixel clusters, crisp dark outline. Use reference botanical plague-mask creature, retain plum coat, cream bird mask with orange single eye, leafy sprouts, tan gloves and boots. Redraw simplified readable 32x40 logical-pixel anatomy: shorter coat opens around separated thighs, visible knees and articulated boots, compact enemy about protagonist height. Reduce tiny decorative detail for clean small gameplay sprite, not giant illustration. Clear foot lift each passing pose and little sleeve/scarf follow-through. Comical, no blood/gore."
+    },
+    {
+      "id": "classic",
+      "ref": "biological-v3.png",
+      "prompt": "Production PIXEL GAME MOVEMENT ATLAS. EXACTLY 4 columns x 2 rows, eight full-body frames in sequential reading order. Same character, identical identity, colors, camera, scale and aligned groundline every cell. Real eight-pose walk cycle: left contact, down, passing with trailing knee bent, up, right contact, down, passing, up; alternate thighs/calves/feet and opposite arm swings. Three-quarter front game camera, facing slightly right, no direction change. Transparent gutters, no overlaps or cropping, no text, grid, floor/shadows/background. TRUE alpha. Authentic hard square pixel clusters, crisp dark outline. Use reference lean hunched scavenger with cream bandaged bird/skull mask, red sensor eye, dusty burgundy patient coat, long clawed gloves and dark boots. Simplify to readable32x44 logical-pixel enemy, reduce exposed anatomical detail, stylize forearms as padded rust-red sleeves and dark gloves, no gore or bleeding. Preserve recognizable mask/hunched silhouette but shorten arm overhang and coat enough for BOTH independent legs, knees and feet to animate clearly. Eight subtly stalking poses."
+    },
+    {
+      "id": "machine",
+      "ref": "machine-v3.png",
+      "prompt": "Production PIXEL GAME MOVEMENT ATLAS. EXACTLY 4 columns x 2 rows, eight full-body frames in sequential reading order. Same character, identical identity, colors, camera, scale and aligned groundline every cell. Real eight-pose walk cycle: left contact, down, passing with trailing knee bent, up, right contact, down, passing, up; alternate thighs/calves/feet and opposite arm swings. Three-quarter front game camera, facing slightly right, no direction change. Transparent gutters, no overlaps or cropping, no text, grid, floor/shadows/background. TRUE alpha. Authentic hard square pixel clusters, crisp dark outline. Use reference security robot: ivory sensor helmet, red horizontal eye, blue-grey armored torso, yellow hazard strips, copper elbow/knee joints, small integrated right forearm blaster. Compact32x44 logical-pixel humanoid anatomy appropriate ordinary enemy, simplify excessive cables/armor lines into chunky readable panels. Eight alternating mechanical walk poses with visible hinged knees, boots lifting and left arm swinging opposite legs; weapon arm steadier. No extra weapons."
+    },
+    {
+      "id": "charger",
+      "ref": "charger-v3.png",
+      "prompt": "Production PIXEL GAME MOVEMENT ATLAS. EXACTLY 4 columns x 2 rows, eight full-body frames in sequential reading order. Same character, identical identity, colors, camera, scale and aligned groundline every cell. Real eight-pose walk cycle: left contact, down, passing with trailing knee bent, up, right contact, down, passing, up; alternate thighs/calves/feet and opposite arm swings. Three-quarter front game camera, facing slightly right, no direction change. Transparent gutters, no overlaps or cropping, no text, grid, floor/shadows/background. TRUE alpha. Authentic hard square pixel clusters, crisp dark outline. Use THIS approved hulking biological charger, preserve lowered bone crest helmet, dark red/plum padded suit silhouette, enormous asymmetrical armored forearms and heavy clawed feet. Simplify as48x48 logical-pixel broad stocky enemy with separated short powerful legs and visible knees. Do not introduce ram horns, sheep horns, leafy helmet, cartoon boxing gloves, or new mascot face. Maintain approved masked monster identity. Eight lumbering walk poses, weight shifting hips, boots clearly lifting, heavy forearms lag behind. No new gore, no open wounds."
+    },
+    {
+      "id": "drone",
+      "ref": "drone-v3.png",
+      "prompt": "Production PIXEL GAME MOVEMENT ATLAS. EXACTLY 4 columns x 2 rows, eight full-body frames in sequential reading order. Same character, identical identity, colors, camera, scale and aligned groundline every cell. Real eight-pose walk cycle: left contact, down, passing with trailing knee bent, up, right contact, down, passing, up; alternate thighs/calves/feet and opposite arm swings. Three-quarter front game camera, facing slightly right, no direction change. Transparent gutters, no overlaps or cropping, no text, grid, floor/shadows/background. TRUE alpha. Authentic hard square pixel clusters, crisp dark outline. Use reference ivory repair drone, teal central lens and battery, two dark circular ducted rotors, copper repair manipulators. Eight HOVER MOVEMENT poses rather than human walking: rotor blade orientation rotates each frame, rotor housings tilt subtly for thrust, central pod banks left then right, hanging manipulators articulate at both elbows and sway behind direction of movement. Preserve whole machine and clear rotor shapes, simplified48x36 logical-pixel ordinary enemy, no legs. Camera and overall position fixed; actual moving rotors and joints."
+    },
+    {
+      "id": "boss",
+      "ref": "boss-v4.png",
+      "prompt": "Production PIXEL GAME MOVEMENT ATLAS. EXACTLY 4 columns x 2 rows, eight full-body frames in sequential reading order. Same character, identical identity, colors, camera, scale and aligned groundline every cell. Real eight-pose walk cycle: left contact, down, passing with trailing knee bent, up, right contact, down, passing, up; alternate thighs/calves/feet and opposite arm swings. Three-quarter front game camera, facing slightly right, no direction change. Transparent gutters, no overlaps or cropping, no text, grid, floor/shadows/background. TRUE alpha. Authentic hard square pixel clusters, crisp dark outline. Use reference smiling PATCHWORK WARDEN boss, padded plum patient suit, tiny striped cap, cream smiling mask with orange plus visor, giant steel shoulders, hydraulic gauntlets, orange chest reactor, armored boots. KEEP the large imposing proportions and detailed gauntlets/reactor; this is a BOSS, NOT miniature or chibi, about twice ordinary enemy height. Rich96x112 logical-pixel art. Eight heavy deliberate steps: visible knee compression, large armored boot lifts, shoulders/gauntlets move with lag, cap/cables follow through. No gore."
+    },
+    {
+      "id": "warden",
+      "ref": "boss-v3.png",
+      "prompt": "Production PIXEL GAME MOVEMENT ATLAS. EXACTLY 4 columns x 2 rows, eight full-body frames in sequential reading order. Same character, identical identity, colors, camera, scale and aligned groundline every cell. Real eight-pose walk cycle: left contact, down, passing with trailing knee bent, up, right contact, down, passing, up; alternate thighs/calves/feet and opposite arm swings. Three-quarter front game camera, facing slightly right, no direction change. Transparent gutters, no overlaps or cropping, no text, grid, floor/shadows/background. TRUE alpha. Authentic hard square pixel clusters, crisp dark outline. Use reference original armored surgical cyborg WARDEN boss, dark hood, ivory angular mask with orange cross visor, massive blue-grey steel slab shoulders, burgundy insulated cable bundles, orange reactor, huge mechanical fists and thick feet. Preserve imposing large proportions and detailed armor, NOT compressed to ordinary enemy size, rich96x112 logical-pixel boss. Eight heavy mechanical strides, hydraulic knee bending and alternating boots lifting, shoulder/gauntlet lag, cable follow-through. No blood, wounds or exposed organs."
+    }
+  ],
+  "actions": [
+    {
+      "id": "biological",
+      "ref": "biological-v4.png",
+      "prompt": "Production pixel game ACTION atlas of the referenced character. EXACT SIX COLUMNS and FOUR ROWS =24 isolated full-body sprites in a transparent regular grid. Read LEFT TO RIGHT within each row. Row1 SIX ATTACK poses: prepare, windup/raise, impact/extension, follow-through, recovery, neutral. Row2 SIX HIT REACTION poses: start neutral, recoil, deeper flinch, regain balance, recover, neutral. Row3 SIX DEATH poses: stumble, buckle knees, fall sideways, ground impact, settle, lie still on ground. Row4 SIX SPECIAL poses described below. Every pose must be genuinely redrawn with connected anatomical/mechanical joints, no cut-and-rotate gaps, no disconnected hands, feet or torso. Same outfit, proportions, scale and three-quarter right-facing camera in ALL24 cells. Entire body uncropped, ample transparent gutters. Actual transparent alpha, no grey/white backdrop, floor/shadows, grid lines, text, labels or extra characters. Crisp square-pixel game art with dark outline. Preserve plum-coat botanical plague-mask creature, cream bird mask orange eye, two leafy sprouts, tan gloves/boots. Simplified32x40 logical-pixel ordinary monster, separated legs and compact readable limbs. Row1 claw swipe with arms reaching forward. Row4 spore spit: lean back/inflate chest, pull mask back, thrust head forward, spit expression, recoil, reset. No gore."
+    },
+    {
+      "id": "classic",
+      "ref": "biological-v3.png",
+      "prompt": "Production pixel game ACTION atlas of the referenced character. EXACT SIX COLUMNS and FOUR ROWS =24 isolated full-body sprites in a transparent regular grid. Read LEFT TO RIGHT within each row. Row1 SIX ATTACK poses: prepare, windup/raise, impact/extension, follow-through, recovery, neutral. Row2 SIX HIT REACTION poses: start neutral, recoil, deeper flinch, regain balance, recover, neutral. Row3 SIX DEATH poses: stumble, buckle knees, fall sideways, ground impact, settle, lie still on ground. Row4 SIX SPECIAL poses described below. Every pose must be genuinely redrawn with connected anatomical/mechanical joints, no cut-and-rotate gaps, no disconnected hands, feet or torso. Same outfit, proportions, scale and three-quarter right-facing camera in ALL24 cells. Entire body uncropped, ample transparent gutters. Actual transparent alpha, no grey/white backdrop, floor/shadows, grid lines, text, labels or extra characters. Crisp square-pixel game art with dark outline. Preserve lean hunched burgundy patient-coat stalker with bandaged cream bird/skull mask, red sensor eye, long gloved claws and dark boots. Simplified32x44 logical-pixel enemy; make rust-red forearms look padded rather than exposed anatomy. Row1 lunging claw swipe. Row4 healing/support gesture: raise both forearms, spread fingers, teal palm glow, channel pulse, lower arms, reset. No gore."
+    },
+    {
+      "id": "machine",
+      "ref": "machine-v3.png",
+      "prompt": "Production pixel game ACTION atlas of the referenced character. EXACT SIX COLUMNS and FOUR ROWS =24 isolated full-body sprites in a transparent regular grid. Read LEFT TO RIGHT within each row. Row1 SIX ATTACK poses: prepare, windup/raise, impact/extension, follow-through, recovery, neutral. Row2 SIX HIT REACTION poses: start neutral, recoil, deeper flinch, regain balance, recover, neutral. Row3 SIX DEATH poses: stumble, buckle knees, fall sideways, ground impact, settle, lie still on ground. Row4 SIX SPECIAL poses described below. Every pose must be genuinely redrawn with connected anatomical/mechanical joints, no cut-and-rotate gaps, no disconnected hands, feet or torso. Same outfit, proportions, scale and three-quarter right-facing camera in ALL24 cells. Entire body uncropped, ample transparent gutters. Actual transparent alpha, no grey/white backdrop, floor/shadows, grid lines, text, labels or extra characters. Crisp square-pixel game art with dark outline. Preserve compact security robot ivory sensor helmet red horizontal eye, blue-grey armor, yellow hazard marks, copper joints, integrated right forearm gun. Simplified32x44 logical-pixel ordinary enemy. Row1 aims blaster, locks shoulder, fires with visible arm/shoulder recoil, recovers aim. Row4 reload/maintenance: withdraw blaster arm, reach with left hand, adjust magazine/arm socket, reinsert component, latch, reset. No detached panels."
+    },
+    {
+      "id": "charger",
+      "ref": "charger-v3.png",
+      "prompt": "Production pixel game ACTION atlas of the referenced character. EXACT SIX COLUMNS and FOUR ROWS =24 isolated full-body sprites in a transparent regular grid. Read LEFT TO RIGHT within each row. Row1 SIX ATTACK poses: prepare, windup/raise, impact/extension, follow-through, recovery, neutral. Row2 SIX HIT REACTION poses: start neutral, recoil, deeper flinch, regain balance, recover, neutral. Row3 SIX DEATH poses: stumble, buckle knees, fall sideways, ground impact, settle, lie still on ground. Row4 SIX SPECIAL poses described below. Every pose must be genuinely redrawn with connected anatomical/mechanical joints, no cut-and-rotate gaps, no disconnected hands, feet or torso. Same outfit, proportions, scale and three-quarter right-facing camera in ALL24 cells. Entire body uncropped, ample transparent gutters. Actual transparent alpha, no grey/white backdrop, floor/shadows, grid lines, text, labels or extra characters. Crisp square-pixel game art with dark outline. Preserve APPROVED broad stocky biological charger with lowered bone beak/crest helmet, dark-red/plum suit, huge asymmetrical armored forearms and clawed feet, compact48x48 logical-pixel silhouette. Absolutely do NOT add sheep/ram horns, boxing gloves, leafy helmet or mascot face. Row1 raises heavy forearms then slams both down, weight compresses knees. Row4 charging: crouch, lower head, push off, forward leaning sprint stride one, alternate stride two, brace/recover. Preserve connected anatomy and no new gore."
+    },
+    {
+      "id": "drone",
+      "ref": "drone-v3.png",
+      "prompt": "Production pixel game ACTION atlas of the referenced character. EXACT SIX COLUMNS and FOUR ROWS =24 isolated full-body sprites in a transparent regular grid. Read LEFT TO RIGHT within each row. Row1 SIX ATTACK poses: prepare, windup/raise, impact/extension, follow-through, recovery, neutral. Row2 SIX HIT REACTION poses: start neutral, recoil, deeper flinch, regain balance, recover, neutral. Row3 SIX DEATH poses: stumble, buckle knees, fall sideways, ground impact, settle, lie still on ground. Row4 SIX SPECIAL poses described below. Every pose must be genuinely redrawn with connected anatomical/mechanical joints, no cut-and-rotate gaps, no disconnected hands, feet or torso. Same outfit, proportions, scale and three-quarter right-facing camera in ALL24 cells. Entire body uncropped, ample transparent gutters. Actual transparent alpha, no grey/white backdrop, floor/shadows, grid lines, text, labels or extra characters. Crisp square-pixel game art with dark outline. Preserve compact ivory repair drone with teal lens/battery, two ducted side rotors, copper articulated manipulators. Simplified48x36 logical-pixel hovering enemy. No human legs. Row1 energy shot: aim lens, brace arms, lens flash, housing recoil, steady, reset. Row2 pod tilts and arms react to impact. Row3 rotors slow, tip, sink, crash sideways, folded manipulators, settle. Row4 repair: extend both manipulators, bend elbows toward target, teal tip glow, channel, retract, reset. Different blade orientation each frame."
+    },
+    {
+      "id": "boss",
+      "ref": "boss-v4.png",
+      "prompt": "Production pixel game ACTION atlas of the referenced character. EXACT SIX COLUMNS and FOUR ROWS =24 isolated full-body sprites in a transparent regular grid. Read LEFT TO RIGHT within each row. Row1 SIX ATTACK poses: prepare, windup/raise, impact/extension, follow-through, recovery, neutral. Row2 SIX HIT REACTION poses: start neutral, recoil, deeper flinch, regain balance, recover, neutral. Row3 SIX DEATH poses: stumble, buckle knees, fall sideways, ground impact, settle, lie still on ground. Row4 SIX SPECIAL poses described below. Every pose must be genuinely redrawn with connected anatomical/mechanical joints, no cut-and-rotate gaps, no disconnected hands, feet or torso. Same outfit, proportions, scale and three-quarter right-facing camera in ALL24 cells. Entire body uncropped, ample transparent gutters. Actual transparent alpha, no grey/white backdrop, floor/shadows, grid lines, text, labels or extra characters. Crisp square-pixel game art with dark outline. Preserve smiling PATCHWORK WARDEN, giant plum padded suit, tiny striped cap, cream smiling mask with orange plus visor, broad steel shoulders, huge hydraulic gauntlets, orange chest reactor, armored boots. BOSS stays large, detailed96x112 logical-pixel style, about twice ordinary enemy height; do not simplify to tiny monster. Row1 massive overhead fist slam, actual knee compression and connected gauntlet articulation. Row4 phase transition: bow head, clench fists, spread arms, reactor glows bright, shoulder vents open slightly, resume combat stance. No gore."
+    },
+    {
+      "id": "warden",
+      "ref": "boss-v3.png",
+      "prompt": "Production pixel game ACTION atlas of the referenced character. EXACT SIX COLUMNS and FOUR ROWS =24 isolated full-body sprites in a transparent regular grid. Read LEFT TO RIGHT within each row. Row1 SIX ATTACK poses: prepare, windup/raise, impact/extension, follow-through, recovery, neutral. Row2 SIX HIT REACTION poses: start neutral, recoil, deeper flinch, regain balance, recover, neutral. Row3 SIX DEATH poses: stumble, buckle knees, fall sideways, ground impact, settle, lie still on ground. Row4 SIX SPECIAL poses described below. Every pose must be genuinely redrawn with connected anatomical/mechanical joints, no cut-and-rotate gaps, no disconnected hands, feet or torso. Same outfit, proportions, scale and three-quarter right-facing camera in ALL24 cells. Entire body uncropped, ample transparent gutters. Actual transparent alpha, no grey/white backdrop, floor/shadows, grid lines, text, labels or extra characters. Crisp square-pixel game art with dark outline. Preserve original surgical cyborg warden with dark hood, ivory angular mask orange cross sensor, huge blue-grey steel slab shoulders, burgundy insulated cables, orange reactor, massive industrial fists/boots. Keep imposing detailed96x112 logical-pixel BOSS proportions, no downscaling to ordinary enemy silhouette. Row1 massive two-fist impact/slam with readable windup and knee/shoulder follow-through. Row4 phase transition: brace, lift shoulders, open reactor armor a little, orange power surge, clench fists, recover. No blood or exposed organs."
+    }
+  ],
+  "retryNote": "Five initially failed/matted action generations were subsequently regenerated successfully with generous zero-alpha gutters.",
+  "acceptedActionAtlases": [
+    {
+      "id": "biological",
+      "src": "biological-actions-v5.png",
+      "columns": 6,
+      "rows": 4,
+      "frames": 24
+    },
+    {
+      "id": "classic",
+      "src": "classic-actions-v5.png",
+      "columns": 6,
+      "rows": 4,
+      "frames": 24
+    },
+    {
+      "id": "machine",
+      "src": "machine-actions-v5.png",
+      "columns": 6,
+      "rows": 4,
+      "frames": 24
+    },
+    {
+      "id": "charger",
+      "src": "charger-actions-v5.png",
+      "columns": 6,
+      "rows": 4,
+      "frames": 24
+    },
+    {
+      "id": "drone",
+      "src": "drone-actions-v5.png",
+      "columns": 6,
+      "rows": 4,
+      "frames": 24
+    },
+    {
+      "id": "boss",
+      "src": "boss-actions-v5.png",
+      "columns": 6,
+      "rows": 4,
+      "frames": 24
+    },
+    {
+      "id": "warden",
+      "src": "warden-actions-v5.png",
+      "columns": 6,
+      "rows": 4,
+      "frames": 24
+    }
+  ],
+  "animationMethod": "Drawn sprite frames plus explicit articulated keyframes. Persistent actorOwner references prevent per-frame render clones resetting movement clocks.",
+  "weaponPrompts": [
+    {
+      "id": "handles",
+      "prompt": "Use case: production pixel game assets. EXACT FIVE COLUMNS ONE ROW, five separate modular weapon GRIPS ONLY for an original cyberpunk ink-creature roguelike. Left to right: (1) electric circular-saw pistol grip with exposed brass motor and circular mounting socket, NO saw blade; (2) segmented spine sword hilt, short dark leather handle, teal guard, upward blade connector, NO blade; (3) hydraulic hammer shaft with copper piston and chunky bottom grip, NO hammer head; (4) magnetic returning-disc handle with teal gimbal and orange lock, NO throwing blade; (5) long polearm shaft with wrapped grip, copper collars, upward head connector, NO spear blade. Each part oriented upright pointing upward, viewed flat side-on with NO perspective, lower grip pivot aligned at center-bottom of each cell and attachment at center-top. Same 48x64 logical-pixel density. Rich readable handmade pixel clusters, precise silhouette, hard black-navy outline, restrained dark teal steel/brass/ivory/orange accents, three shade levels. All fingers/handles absent, no full character. Each complete inside its equal cell, 20% transparent gutters, no overlap. True zero-alpha transparent PNG, no shadows, backdrop, labels, text, watermarks, UI or grid. Distinct interesting functional shapes, no simple generic rectangle icons."
+    },
+    {
+      "id": "heads",
+      "prompt": "Use case: production pixel game modular weapon HEADS atlas. EXACT FOUR COLUMNS TWO ROWS, eight separate heads, left-to-right then top-to-bottom: (1) silver-toothed circular saw disc, orange hub, central mounting hole; (2) enormous asymmetric greatsword blade, broad ivory-steel cutting edge and dark teal spine; (3) crescent cleaver blade, hooked tip and polished edge; (4) flame-element serrated blade with orange internal heat channels; (5) electric forked crown with brass coil and small yellow arcs; (6) hacking terminal weapon head, black-teal angular circuit blade with mint eye and data traces; (7) physical heavy coffin-anvil hammer head, thick chamfered blue steel blocks and copper rivets; (8) fire heavy furnace hammer core, armored boxy head with recessed glowing orange vents. Heads only, NO handles or shafts, no complete weapon. Upright orientation with attachment connector exactly center-bottom of each cell, saw center-hole centered, same flat side-on camera and coarse logical-pixel density across all assets, bigger heavy heads keep a broader silhouette. Original cyberpunk ink-forge style, highly readable crafted pixels, hard navy outline, 3-value shading, steel/teal/copper/bone palette, elemental accents restrained. Separate complete cells with 20% transparent padding. Genuine zero-alpha transparent RGBA PNG, no background, shadows, smooth painting, text, labels, grid or watermarks."
+    },
+    {
+      "id": "guns",
+      "prompt": "Use case: production pixel modular GUN BODY atlas, EXACT FOUR COLUMNS ONE ROW. Left-to-right: (1) compact surgical needle submachine gun with silver syringe barrel, copper receiver, teal grip; (2) long twin-rail electric rifle body with brass capacitors and small yellow coils; (3) chunky ember projector body, insulated orange heat vents and short reinforced muzzle; (4) spectral hacking carbine body, dark angular receiver and mint data-eye lights. NO magazines attached: show an empty modular magazine socket. All guns point straight UP vertically, flat side-on pixel-art projection, grip/pivot center-bottom, same attachment coordinates and 48x64 logical-pixel density. Same original dark cyberpunk clinic forge design, functional crafted shapes, crisp chunky pixels and navy outline, three shade levels, steel/copper/teal palette, sparse orange/mint/yellow accents. Entire body and muzzle inside each cell with wide transparent gutters, no overlap. Genuine zero-alpha transparency, no floor, shadows, hands, text, labels, grid or watermark."
+    },
+    {
+      "id": "magazines",
+      "prompt": "Use case: production pixel-game gun MAGAZINE atlas, EXACT THREE COLUMNS ONE ROW. Left-to-right: (1) slim micro-needle magazine, tiny needle viewing window and dense fine feed; (2) standard curved steel magazine, medium cartridge viewing windows and copper top; (3) heavy-core drum magazine, wide round armored drum with six large orange cartridge chambers and teal feed connector. All isolated modular parts oriented UPRIGHT with gun connector exactly top-center of each equal cell, flat side-on view, identical coarse 48x64 logical-pixel density, readable distinct small/medium/heavy ammunition sizes. Handcrafted hard square pixel clusters, navy outline, three shade levels, copper/dark teal/steel with orange highlights, matches cyberpunk ink-forge weapons. Complete inside each cell with 20% transparent padding. True zero-alpha transparent PNG, no guns, hands, shadows, background, text, labels, grid or watermark."
+    }
+  ],
+  "weaponGunsFinalPrompt": "A transparent sprite sheet of FOUR whimsical, obviously fictional SPACE-BLASTER ITEMS for a cute 2D pixel game with a living ink-blob hero. EXACT FOUR COLUMNS ONE ROW, upright orientation pointing upward. These are stylized nonfunctional fantasy inventory icons, not real objects or manufacturing diagrams. Left to right: (1) compact teal-and-ivory needle-beam gadget with a tiny glowing blue tube; (2) slender twin-prong electric wand-blaster with a large bright yellow coil; (3) chunky orange bubble-ember projector with rounded insulated shell; (4) angular mint ghost-data blaster with luminous cartoon eye panel. Each has a small empty game-module connector below the body for a separate magazine icon, no magazine attached. Original playful cyberpunk forge theme, chunky authentic pixel-art clusters at 40x56 logical-pixel scale, one-pixel navy outline, three-level shading, teal/copper/ivory/orange palette. Same flat side-view camera and aligned bottom pivots. Entire isolated items inside equal cells with very generous zero-alpha transparent gutters, no overlap. No characters, hands, text, labels, diagrams, floor, shadows, scenery or background. Genuine RGBA transparency.",
+  "scenePrompt": "../scenes/CHAPTER-PROMPT.txt",
+  "website": "Imagenation auto-browser connection failed; manual prompts provided in project root 外部生图提示词.txt. Final ready raster assets generated with built-in image_gen.",
+  "review": "After user instruction to skip tests, no further automated tests, syntax checks or browser verification were run.",
+  "weaponAssets": {
+    "handles": "../weapons/handles-v6.png",
+    "heads": "../weapons/heads-v6.png",
+    "guns": "../weapons/guns-v6.png",
+    "magazines": "../weapons/magazines-v6.png"
+  }
+}

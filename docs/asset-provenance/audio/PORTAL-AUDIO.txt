@@ -1,0 +1,6 @@
+ink-portal-loop.wav / 2026-11-26
+原创传送氛围音：8秒、32000Hz、16-bit stereo WAV。
+低频空腔嗡鸣、空间涟漪和轻脉冲，无现成歌曲、录音或采样；不是Portal游戏音轨。
+各背景振荡/调制在8秒内完成整数周期；短脉冲两端回到零，循环不带片尾淡出。
+仅用于加载/进入箱庭界面，LoadingScreen隐藏时停止，不替代战斗或非战斗配乐。
+生成源码：work/compose_portal_sound.py。

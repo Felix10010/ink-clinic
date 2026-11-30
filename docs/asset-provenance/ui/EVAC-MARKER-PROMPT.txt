@@ -1,0 +1,15 @@
+2026-11-30 · Built-in imagegen · painted evacuation triangle
+Saved runtime file: dist/assets/ui/evac-flare-marker-v1.png
+Generated source: [local source path omitted]
+1280 x 1280 RGBA, transparent background.
+
+Production prompt specification:
+Create a single upward-pointing green triangular industrial navigation marker
+as a painted pixel-art game sprite, not a flat vector shape. Dark worn steel
+frame, green luminous inset, small brass bolts, restrained light and concrete
+sewer/factory texture. Center it with a transparent safety margin. No words,
+letters, numbers, outer sign board or scene background.
+
+Runtime rotates this same raster toward the active smoke flare during wave 8
+and toward the lower passage in ordinary rooms. It is placed near the goal or
+clamped to the visible screen edge, avoiding the bottom equipment panels.

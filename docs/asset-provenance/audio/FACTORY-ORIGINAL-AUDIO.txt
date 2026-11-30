@@ -1,0 +1,43 @@
+工厂关底声音记录 / 更新 2026-11-29
+
+当前二阶段已替换为官方《无序频谱》循环剪辑 ink-factory-ep16-loop.wav，并非本项目原创音乐；来源与精确剪辑参数见EP16-LOOP-SOURCE.txt、同名json。下面的v2内容是历史原创试作记录。
+
+以下历史原创试作及动作音效以 Node 标准库合成；当前二阶段例外，使用用户指定的官方EP16作战曲剪辑。动作声音源码：work/compose_factory_audio.mjs；新两阶段音乐和环境声音源码：work/compose_factory_phases.mjs。
+
+BGM 已按用户意见完全重做为两段。旧 ink-factory-boss-loop.wav 与被否定的 7/8 拍 ink-factory-phase2-loop.wav 均不再运行引用，拒稿保留于 work/audio-drafts。
+一阶段：ink-factory-phase1-loop.wav / 36.000 秒，32000 Hz / 16-bit / 立体声 PCM。
+以厂房低沉压力、连续传送滚轮、伺服机械臂、装配扣合、间歇焊接和重压机为主，弱化旋律。六组交替声源及早晚反射营造封闭空间；没有常规战斗鼓组。播放增益 0.072。
+二阶段历史原创试作 v2（已退出运行，保留在work/audio-drafts）：ink-factory-phase2-v2-loop.wav / 56.000 秒，120 BPM，28 小节稳 4/4 拍，32000 Hz / 16-bit / 立体声 PCM。
+原创机械追击配乐：连续低音 riff、厚实但抑制高频的鼓组、暗色宽和弦与稀疏记忆动机。曲式为 A 8 小节、B 8 小节、桥段 4 小节、A' 8 小节，避免上一版 7/8 拍的警号和碎音拼接感。D小调及原创呼应旋律，不引用普通战斗曲的音符、编排或录音。柔和失真与有限带宽减轻刺耳感；原始试听 RMS 约0.242，游戏内增益降低至0.048，并保留命中 duck，让玩家打击声居前。
+本次仅制作新的二阶段 sibling 文件：work/compose_factory_phase2_v2.mjs。该脚本不会写入一阶段、入场、普通战斗或非战斗文件，并在生成前后验证它们的 SHA256 完全相同。一阶段保留用户批准的原文件，SHA256：269fb6194d369d43cb83fcb69c1b01fb089f20460982af537cfd6a3a40704c4e。
+官方原声检索参考（只参考低音推动、稳定节奏、记忆动机与渐进配器方向，不提取录音或旋律）：
+Furi / G4F Records《Make this right》http[local source path omitted]
+Chris Christodoulou《Risk of Rain 2》官方专辑及 electronic / metal / progressive rock 配器标签 http[local source path omitted]
+SQUARE ENIX《NieR:Automata》官方原声与《Bipolar Nightmare》曲目试听页 http[local source path omitted]
+所有事件、尾音与房间反射按周期绕回开头，没有全曲片头/片尾淡入淡出。
+MusicDirector：sealed / breach 使用 factoryAmbient；combat / dying / defeated 使用 factory；布尔 true 兼容旧 factory 调用。
+阶段转换保持 0.55 秒淡出、0.30 秒静音、0.75 秒淡入。exploration / combat / factoryAmbient / factory 四条 transport 持续循环，不 seek、不重新起播。两种工厂场景均支持独立命中 duck，不打断场景音量曲线。
+原 ink-combat-loop.wav 和 ink-rest-loop.wav 不变。
+
+额外现场环境短音（由真实工作件跨工位触发，低音量叠于一阶段声场）：
+ink-factory-weld.wav：0.340 秒，柔和焊接嘶响，峰值 0.62。
+ink-factory-assembly.wav：0.300 秒，装配夹具双段扣合，峰值 0.68。
+这两种现场环境提示不触发音乐 duck；没有制作真实录音的强烈焊机尖噪。
+
+专属单次音效（32000 Hz / 16-bit / 单声道 PCM）：
+ink-factory-chain-form.wav：0.670 秒，链刃齿条展开、加速棘轮与末尾金属锁合。
+ink-factory-chain.wav：0.540 秒，重链刃劈落、低沉冲击、短链环沉降。
+ink-factory-grab.wav：0.450 秒，机械巨手双段扣合与受力结构。
+ink-factory-slam.wav：0.730 秒，巨手拍地、低频地板传导与金属骨架回响。
+ink-factory-boost.wav：0.650 秒，对齐推进器预警时长，柔和低频电机/气流蓄能，逐渐增加压力。
+ink-factory-dash.wav：0.800 秒，持续推进喷射，快速起动、平滑停喷；只在冲刺开始时触发一次。
+ink-factory-missile-launch.wav：0.460 秒，发射座开盖、低沉推动闷冲与短火箭气流；对应 factory-missile，播放倍率0.50、250毫秒去重、最多2声部。独立源码 work/compose_factory_missile.mjs，不修改音乐或入场声。
+ink-factory-part-break.wav：0.590 秒，部件断裂、闷响与碎零件落地。
+ink-factory-entry-sequence.wav：4.200 秒，整个破门入场共用一条时间线；0秒解锁移刃，0.60秒链节锁合，1.20秒第一斩，1.80秒第二斩，2.15秒重劈撕门，2.58秒与3.04秒踏入两步，3.30–4.20秒残骸厂房尾响。
+factory-breach 仅播放上述完整声序列；factory-enter 是无声状态事件，不再叠加旧落步重击。旧 ink-factory-breach.wav / ink-factory-enter.wav 不再用于这两个事件。
+ink-factory-death.wav：2.250 秒，多段低沉解体与逐渐减弱的结构爆裂。
+
+事件：factory-chain-form / factory-chain / factory-grab / factory-slam / factory-boost / factory-dash / part-break / factory-breach / factory-enter / factory-death。
+API：WeaponAudio.play(event, weapon, payload)；MusicDirector.setScene(combat, quiet, factoryStage)。
+推进蓄能和喷射使用固定音高，以保持动作长度；其余短冲击仅有极小随机音高变化。连续喷射音量较低，给玩家命中及危险提示留出空间；音频池限制并发和重复间隔，避免每帧叠音。
+入场声序列使用 MusicDirector.duckFor(4.2,0.18) 长压低，一般命中不提前抬回配乐。syncFactoryEntry 仅同步该段长声效：暂停菜单/隐藏页时暂停，恢复后按 world.factory.timer 校时续播（偏差阈值0.12秒），离开breach停止，不逐帧重播。普通短音效维持原有单次播放行为。

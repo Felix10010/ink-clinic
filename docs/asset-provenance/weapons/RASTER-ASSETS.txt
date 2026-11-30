@@ -1,0 +1,12 @@
+武器像素配件 / v0.6.0 / 2026-11-26
+
+使用内置image_gen生成，transparent_background=true。原PNG保留，weapon-raster.js只在运行时按透明轮廓切分、最近邻归一为64×64；装配后再按武器真实尺寸显示。没有把旧SVG重新截图当成新素材。
+handles-v6.png：5列1行，saw / edge / impact / gyro / lance。
+heads-v6.png：4列2行，disc / greatblade / steel / ember / coil / daemon / anvil / furnace。
+guns-v6.png：4列1行，needle / rail / cinder / ghost。
+magazines-v6.png：3列1行，micro / standard / heavy。
+
+提示词全集：../actors/ANIMATION-PROMPTS.json，以及项目根目录 外部生图提示词.txt。枪体最终采用更明确的虚构太空游戏道具描述；最初枪体输出被图像服务拦截，未用于项目。
+外部Imagenation网站本轮无法连接；项目已提供完整手工生图提示词，后续仍可导入外部生成图替换。
+
+握柄决定动作，头部决定伤害属性。大剑/重锤保持真实范围；圆锯装配其他头部时仍旋转。枪体有后坐与换弹倾斜，弹夹单独拔插位移。原SVG仅在PNG加载失败时作为功能回退；工坊个人导入图优先。

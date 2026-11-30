@@ -1,0 +1,93 @@
+{
+  "title": "无序频谱 · 弱电缆层",
+  "sourceCid": "461122",
+  "officialPage": "http[local source path omitted]",
+  "artists": [
+    "塞壬唱片-MSR"
+  ],
+  "source": "[local source path omitted]",
+  "sourceSha256": "b43e489b7a4799a9ea2e5d88609f6994cc405b142b6622f01731416c0c20e011",
+  "sourceDuration": 164.776125,
+  "sourceStart": 14.2459791666667,
+  "sourceAudibleStart": 14.3259791666667,
+  "sourceEnd": 71.6394120024876,
+  "crossfade": 0.08,
+  "method": "Forward main passage; pre-roll material smoothly overlaps the tail before the downbeat; PCM loop with no intro/outro fade",
+  "seconds": 57.3134375,
+  "sampleRate": 48000,
+  "channels": 2,
+  "peak": 0.709808349609375,
+  "gain": 1,
+  "rms": 0.2861315447372561,
+  "sha256": "a4bebbcab5b5c4e8c35ea29a1d9e97b5f140adc1884617a21fa4be5c67175a7a",
+  "cleanLoop": "ink-factory-ep16-loop.wav",
+  "cleanLoopSha256": "5dd697a7d48693f384a926a118da6a9dd3604aec018c1815656c6b72293d4bfa",
+  "addedLayer": {
+    "originalSynthesis": true,
+    "layerFile": "work/music-source/EP16-cable-layer.wav",
+    "seed": "C4B1E202",
+    "eventCount": 9,
+    "events": [
+      {
+        "start": 4.6,
+        "duration": 0.2611368721956387,
+        "pan": -0.3626745118573308,
+        "voicePeak": 0.026879015936516225
+      },
+      {
+        "start": 9.9,
+        "duration": 0.21668799980543552,
+        "pan": 0.44449882391840223,
+        "voicePeak": 0.03059375979145989
+      },
+      {
+        "start": 15.45,
+        "duration": 0.18189825994195416,
+        "pan": -0.42714828586205844,
+        "voicePeak": 0.03438813840178773
+      },
+      {
+        "start": 22.7,
+        "duration": 0.21480947161791847,
+        "pan": 0.44366844275034967,
+        "voicePeak": 0.02835326759982854
+      },
+      {
+        "start": 29.4,
+        "duration": 0.20886320929974317,
+        "pan": -0.31794437133707104,
+        "voicePeak": 0.026833537154830993
+      },
+      {
+        "start": 36.6,
+        "duration": 0.21509287872584537,
+        "pan": 0.37907699750736357,
+        "voicePeak": 0.035533627580385654
+      },
+      {
+        "start": 43.1,
+        "duration": 0.18969224410364405,
+        "pan": -0.5548899791669101,
+        "voicePeak": 0.034342306928243485
+      },
+      {
+        "start": 49.5,
+        "duration": 0.2044607309368439,
+        "pan": 0.44579331927932797,
+        "voicePeak": 0.03147624960774556
+      },
+      {
+        "start": 54.75,
+        "duration": 0.2670302473870106,
+        "pan": -0.40327735360711814,
+        "voicePeak": 0.02849114871956408
+      }
+    ],
+    "peak": 0.030280587694912594,
+    "rms": 0.0008125291897546934,
+    "rmsDbFS": -61.8032205646019,
+    "changedFramePercent": 3.3051440452628,
+    "band": "approximately 270–1600 Hz, two-stage low-pass, no full-track hiss",
+    "firstAndLastSecondsUnchanged": 1
+  }
+}

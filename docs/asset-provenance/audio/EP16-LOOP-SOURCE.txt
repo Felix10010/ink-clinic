@@ -1,0 +1,25 @@
+工厂二阶段当前音乐：无序频谱（EP16 / act3mainss_bat1）循环剪辑。
+来源：塞壬唱片-MSR / 上海鹰角网络科技有限公司；并非本项目原创作曲。
+官方页面：http[local source path omitted]
+官方metadata：http[local source path omitted]
+源文件为官方公开的24-bit PCM / 48kHz / 双声道 WAV，164.776125秒。
+原始文件及metadata完整保存在work/music-source，未覆盖改动原件。
+
+处理：134 BPM、4/4拍；保留约00:14.326至01:11.639的32小节主段。
+实际循环57.3134375秒，采用循环起点前80ms素材与尾部平滑交叠。
+起止整体向前移动约2.38ms，选择左右声道同时较平缓的波形接点，保持整32小节长度。
+接缝左右声道相邻采样差约53/24（16-bit），没有静音头尾、重复前奏或淡出等待。
+干净输出：ink-factory-ep16-loop.wav；参数、哈希见同名json，此文件保持不变。
+当前运行：ink-factory-ep16-cable-loop.wav，同样57.3134375秒。
+在干净版上叠加9次稀疏、弱化的原创电缆接触/电弧声，总计影响约3.31%的采样帧。
+新增噪声层集中约270–1600Hz，经过两级低通和低频清理，柔化起止；没有连续白噪底层。
+左右声道有轻微位置与时间差；新增层整体RMS约0.000813、峰值0.0303，主曲音色与节奏不变。
+首尾各1秒和干净版逐字节相同，保持原循环接缝。
+独立声层：work/music-source/EP16-cable-layer.wav；源码：work/compose_ep16_cable.mjs。
+处理源码：work/prepare_ep16_loop.mjs（支持16/24/32-bit整数PCM输入）。
+游戏沿用持续循环与淡出/留白/淡入，二阶段增益0.04，为武器命中音留出空间。
+第一阶段、完整入场声、普通战斗及诊所配乐保持原字节。
+
+关卡对应：16-12 深埋地底（内部main_16-11），音乐配置act3mainss_bat1。
+核对页：http[local source path omitted]
+曲名列表：http[local source path omitted]

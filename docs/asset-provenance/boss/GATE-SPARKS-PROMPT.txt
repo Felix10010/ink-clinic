@@ -1,0 +1,14 @@
+2026-11-29 · Built-in image_gen through the imagegen skill.
+Runtime asset: factory-gate-sparks-v1.png
+Generated source: [local source path omitted]
+
+Prompt:
+Use case: stylized-concept. Asset type: production 2D pixel-art animation atlas, transparent PNG. EXACTLY FOUR EQUAL COLUMNS and TWO EQUAL ROWS, 8 evenly spaced square cells. Each cell is one frame of the SAME tiny electric short-circuit spark burst for broken industrial gate wiring: a short jagged cyan-white branching arc around a central tiny hot white point, and a few sharp orange-gold mechanical sparks that fall diagonally downward. Frame sequence left-to-right, top-to-bottom: two sparks ignite, arc brightens, branches spread, peak flash, arc breaks, scattered sparks drift, embers fade, one faint ember. Crisp chunky square pixel clusters and discrete 3-to-5 pixel stepped lines, hand-drawn retro game sprite quality, no gradients or blur. Tiny local effect only, not a screen-filling explosion. Each effect fits inside the central 60 percent of its square cell, generous empty transparent gutter between cells. Equal scale, identical alignment and pivot in all 8 cells. Actual transparent background and empty transparent gutters. Do not paint a checkerboard. No objects, no frame borders, no numbered labels, no words, no typography, no UI. No grey or white backdrop, no fog or smoke, no bloom haze. This will be displayed about 16 to 34 game pixels wide.
+
+Integration:
+factory-boss-art.js loads the PNG with the existing factory art group and passes it to setFactorySparkArt. factory-gate-sparks.js renders sparse 8-frame local bursts at gate wiring, stronger bursts at the existing breach strikes, and occasional smaller arcs on broken posts afterward. No full-screen flash or strobe is used.
+The former door-rubble PNG, rubble draw functions, flying strip fragments and repeated wall/floor painting are no longer loaded or drawn. The warehouse background is supplied separately by factory-warehouse.js. The general drawFactorySpark helper also supports warmOnly, cropping the orange ember region of the original painted cell for chain-blade floor contact.
+
+Helper:
+drawFactorySpark(ctx,{x,y,size=48,frame=0,angle=0,alpha=1,warmOnly=false})
+frame is modulo 8. Cell-sized output includes transparent margins; actual visible burst is about half of size.

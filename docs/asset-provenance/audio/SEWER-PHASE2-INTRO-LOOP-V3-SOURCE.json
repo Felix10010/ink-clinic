@@ -1,0 +1,178 @@
+{
+  "date": "2026-11-30",
+  "revision": "sewer-phase2-one-time-intro-v3",
+  "officialTitle": "执此剑者",
+  "officialPage": "http[local source path omitted]",
+  "officialCid": "232245",
+  "originalComposition": false,
+  "derivativeRecording": true,
+  "input": "ink-sewer-ep15-remix-v2.wav",
+  "inputSha256": "c58f8e08f028014b55516cab54067dc75877d1c51ac422ade1d1da53016195c1",
+  "sourceStart": 1.3547083333333334,
+  "sourceEnd": 28.783270833333333,
+  "beatGrid": {
+    "estimatedBpm": 135.79996905598657,
+    "inputBeats": 64,
+    "inputBars": 16,
+    "bars": [
+      {
+        "bar": 1,
+        "startSeconds": 0,
+        "endSeconds": 1.7673125,
+        "rms": 0.1907848630585976
+      },
+      {
+        "bar": 2,
+        "startSeconds": 1.7673125,
+        "endSeconds": 3.5346041666666665,
+        "rms": 0.16874166644808414
+      },
+      {
+        "bar": 3,
+        "startSeconds": 3.5346041666666665,
+        "endSeconds": 5.301916666666667,
+        "rms": 0.1604359357465463
+      },
+      {
+        "bar": 4,
+        "startSeconds": 5.301916666666667,
+        "endSeconds": 7.069229166666666,
+        "rms": 0.1401970202020252
+      },
+      {
+        "bar": 5,
+        "startSeconds": 7.069229166666666,
+        "endSeconds": 8.836520833333333,
+        "rms": 0.14548465828593163
+      },
+      {
+        "bar": 6,
+        "startSeconds": 8.836520833333333,
+        "endSeconds": 10.603833333333334,
+        "rms": 0.1480798570905967
+      },
+      {
+        "bar": 7,
+        "startSeconds": 10.603833333333334,
+        "endSeconds": 12.371125,
+        "rms": 0.154836992552387
+      },
+      {
+        "bar": 8,
+        "startSeconds": 12.371125,
+        "endSeconds": 14.1384375,
+        "rms": 0.15314650589063916
+      },
+      {
+        "bar": 9,
+        "startSeconds": 14.1384375,
+        "endSeconds": 15.90575,
+        "rms": 0.18569060165776527
+      },
+      {
+        "bar": 10,
+        "startSeconds": 15.90575,
+        "endSeconds": 17.673041666666666,
+        "rms": 0.1415200069094148
+      },
+      {
+        "bar": 11,
+        "startSeconds": 17.673041666666666,
+        "endSeconds": 19.440354166666665,
+        "rms": 0.14727425361822474
+      },
+      {
+        "bar": 12,
+        "startSeconds": 19.440354166666665,
+        "endSeconds": 21.207666666666668,
+        "rms": 0.14959201058314622
+      },
+      {
+        "bar": 13,
+        "startSeconds": 21.207666666666668,
+        "endSeconds": 22.974958333333333,
+        "rms": 0.15049386519184432
+      },
+      {
+        "bar": 14,
+        "startSeconds": 22.974958333333333,
+        "endSeconds": 24.742270833333333,
+        "rms": 0.15171843458536274
+      },
+      {
+        "bar": 15,
+        "startSeconds": 24.742270833333333,
+        "endSeconds": 26.5095625,
+        "rms": 0.1530999770519672
+      },
+      {
+        "bar": 16,
+        "startSeconds": 26.5095625,
+        "endSeconds": 28.276875,
+        "rms": 0.16656400188861045
+      }
+    ]
+  },
+  "intro": {
+    "startSeconds": 0,
+    "endSeconds": 7.069229166666666,
+    "beats": 16,
+    "bars": 4,
+    "playsOncePerEncounter": true
+  },
+  "loop": {
+    "startSample": 339323,
+    "endSample": 1017968,
+    "startSeconds": 7.069229166666666,
+    "endSeconds": 21.207666666666668,
+    "durationSeconds": 14.1384375,
+    "beats": 32,
+    "bars": 8,
+    "leadInSpliceSeconds": 0.06,
+    "splice": "60 ms smoothstep blend to the original pre-loop downbeat lead-in; no shortening or inserted silence"
+  },
+  "excludedEnding": {
+    "startSeconds": 21.207666666666668,
+    "endSeconds": 28.276875,
+    "beats": 16,
+    "bars": 4
+  },
+  "runtime": {
+    "file": "ink-sewer-ep15-intro-loop-v3.wav",
+    "seconds": 21.207666666666668,
+    "samples": 1017968,
+    "sampleRate": 48000,
+    "channels": 2,
+    "bits": 16,
+    "peak": 0.871551513671875,
+    "rms": 0.15791017743384653,
+    "sha256": "119f1098d0ecc3cf8396535638023289f5ddef80ae9d4e9130afdd2e0b2b2496"
+  },
+  "transition": {
+    "file": "ink-sewer-phase-change-v1.wav",
+    "seconds": 1.2,
+    "samples": 57600,
+    "sampleRate": 48000,
+    "channels": 2,
+    "bits": 16,
+    "peak": 0.1755833440947321,
+    "rms": 0.05256583222379954,
+    "sha256": "1a8a6aa2d07d1f0d36f409844851d1df26bff20496632a58d8db96ff927a075c",
+    "originalSynthesis": true,
+    "runtimeGain": 0.06,
+    "startAfterFadeBegins": 0.2,
+    "phase2StartAfterFadeBegins": 1.35
+  },
+  "playback": {
+    "phase2StartsOnEntry": true,
+    "backgroundPreRoll": false,
+    "loopStartSeconds": 7.069229166666666,
+    "loopEndSeconds": 21.207666666666668,
+    "fadeOldSeconds": 0.75,
+    "phase2DeClickSeconds": 0.006,
+    "phase2RuntimeGain": 0.035,
+    "pause": "Suspend the shared Web Audio clock only while phase two is paused/loading; scheduled intro, bridge and loop retain their sample position."
+  },
+  "attribution": "Official MSR / Hypergryph recording. This is a derivative edit with small original accent additions, not a new original composition or a license grant. Keep attribution and obtain publication permission.",
+  "generator": "work/prepare_ep15_sewer_intro_loop.mjs"
+}

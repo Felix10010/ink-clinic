@@ -1,0 +1,4 @@
+const distance=(p,c)=>{const dx=c.x2-c.x1,dy=c.y2-c.y1,t=Math.max(0,Math.min(1,((p.x-c.x1)*dx+(p.y-c.y1)*dy)/(dx*dx+dy*dy||1)));return Math.hypot(p.x-c.x1-dx*t,p.y-c.y1-dy*t)-c.r;};
+export function factoryPartDistance(part,point){return part.hitCapsules?.length?Math.min(...part.hitCapsules.map(c=>distance(point,c))):Math.hypot(part.x-point.x,part.y-point.y)-part.r;}
+export function factoryTargetInRadius(w,e,point,radius=0){if(!e.factoryBoss&&!e.factoryPart&&!e.factoryGenerator)return null;if(e.factoryGenerator)return e.hp>0&&Math.hypot(e.x-point.x,e.y-point.y)<e.r+radius;if(w.factory?.stage!=='combat')return false;const parts=e.factoryBoss?w.factory.parts:[e];return parts.some(p=>!p.destroyed&&p.hp>0&&factoryPartDistance(p,point)<radius);}
+export function closestFactoryPart(w,point){return w.factory.parts.filter(p=>!p.destroyed).sort((a,b)=>factoryPartDistance(a,point)-factoryPartDistance(b,point))[0];}

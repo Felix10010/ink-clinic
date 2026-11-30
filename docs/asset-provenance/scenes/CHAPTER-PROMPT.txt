@@ -1,0 +1,6 @@
+2026-11-26 — chapter scenery v1
+Tool: built-in image_gen. transparent_background=false.
+Grid order: row 1 warehouse / neon office / skyscraper; row 2 wilderness / greenhouse / biological laboratory.
+Runtime uses perimeter clipping outside the walkable arena; generated architectural features never become fake colliders in the middle.
+
+undefined

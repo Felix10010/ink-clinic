@@ -1,0 +1,38 @@
+#forge{--weapon-color:#d7dce4;width:890px;padding:24px;background:#101d24;border:3px solid #536866;border-top:4px solid #a1c9b4;box-shadow:0 0 0 4px #071117,9px 9px #0008;overflow-y:auto}
+#forge .dialog-title{align-items:center;margin-bottom:19px;padding-bottom:15px;border-bottom:2px solid #2b4247}
+#forge .dialog-title small{display:block;font:10px monospace;letter-spacing:3px;color:#7d9b93}
+#forge .dialog-title h2{margin:3px 0 0;font-size:23px;letter-spacing:3px}
+#forge .dialog-title button{padding:7px 13px;border-width:2px;box-shadow:3px 3px #081219}
+#forge .forge-grid{display:grid;grid-template-columns:minmax(230px,.85fr) minmax(0,1.25fr);gap:23px;align-items:start}
+#forge .forge-loadout{min-width:0;display:grid;gap:12px}
+#forge .forge-part{position:relative;margin:0;padding:10px 12px 11px 39px;border:2px solid #3a5357;background:#172a30;box-shadow:inset 2px 2px #213b40,3px 3px #08151b}
+#forge .forge-part:before{content:'';position:absolute;left:12px;top:14px;width:12px;height:12px;border:3px solid #6f938a;background:#203c42;box-shadow:2px 2px #07151b,inset 2px 2px #aad0b1}
+#forge .forge-part>span{display:block;font-size:11px;line-height:1.4;color:#91aaa4}
+#forge select{width:100%;font-size:13px;line-height:1.5;margin-top:5px;padding:7px 22px 7px 8px;border:1px solid #52706d;background:#0d2028;color:#e2e8d8;text-overflow:ellipsis}
+#forge select:focus-visible{outline:2px solid #e5bd7c;outline-offset:2px}
+#forge .forge-preview-frame{position:relative;display:grid;place-items:center;min-height:245px;padding:9px;border:3px solid var(--weapon-color);background:repeating-linear-gradient(0deg,#11252c 0 2px,#142a30 2px 4px);box-shadow:inset 4px 4px #07161c,inset -4px -4px #213b40,4px 4px #071219}
+#forge .forge-preview-frame:before,#forge .forge-preview-frame:after{content:'';position:absolute;width:5px;height:5px;top:8px;background:#809a8a;box-shadow:0 226px #809a8a;pointer-events:none}
+#forge .forge-preview-frame:before{left:8px}#forge .forge-preview-frame:after{right:8px}
+#forge #weapon-preview{display:block;width:100%;max-width:256px;aspect-ratio:1;border:0;background:transparent;image-rendering:pixelated}
+#forge .forge-panel{min-width:0;display:flex;flex-direction:column;gap:16px}
+#forge #forge-info{margin:0;white-space:normal;font-size:13px}
+#forge .forge-weapon-name{margin:0 0 11px;color:var(--weapon-color);font-size:19px;line-height:1.55;font-weight:700;overflow-wrap:anywhere}
+#forge .forge-traits{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:17px}
+#forge .forge-trait{display:inline-block;border:1px solid #3e5757;background:#1a3035;padding:3px 8px;color:#bdd0bf;font-size:11px;line-height:1.5}
+#forge .forge-trait-effect{border-color:var(--effect-color);color:var(--effect-color);background:#10232a}
+#forge .forge-trait-counter{border-color:#756447;color:#d9bd80}
+#forge .forge-stat-grid{background:#09171d;border:2px solid #2b454a;padding:8px;box-shadow:inset 2px 2px #050f15}
+#forge .forge-stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}
+#forge .forge-stats>*{min-width:0;min-height:62px;background:#162a30;border:1px solid #345055;padding:8px 9px;box-shadow:inset 1px 1px #1e373c}
+#forge .forge-stats svg{color:#87b6a7;image-rendering:pixelated}
+#forge .forge-stats .stat-tile{display:flex;align-items:center;gap:7px}
+#forge .forge-stats .stat-glyph{display:grid;place-items:center;flex:0 0 16px;width:16px;height:20px}
+#forge .forge-stats .stat-copy{display:flex;flex-direction:column;min-width:0;gap:2px}
+#forge .forge-stats .stat-copy small{font-size:10px;line-height:1.4;color:#91a99f;white-space:nowrap}
+#forge .forge-stats .stat-copy b{display:block;color:#e2e6cd;font:700 20px/1.25 monospace;white-space:nowrap}
+#forge .forge-stats .stat-copy em{margin-left:3px;color:#a3baaa;font:10px 'Microsoft YaHei',monospace}
+#forge #equip-forge{width:100%;margin:0;padding:12px 14px;background:#a8c5a0;color:#102823;border:2px solid #d5e1bb;box-shadow:inset -3px -3px #7b9c7b,4px 4px #081219;font-size:15px;letter-spacing:2px}
+#forge #equip-forge:hover{background:#c1d8b2;border-color:#e4edc8}
+@media(min-width:1050px){#forge .forge-stats{grid-template-columns:repeat(3,minmax(0,1fr))}#forge .forge-stats>*{padding:8px 7px}}
+@media(max-width:620px){#forge{padding:17px;width:94vw}#forge .dialog-title{margin-bottom:13px;padding-bottom:11px}#forge .dialog-title h2{font-size:20px}#forge .forge-grid{grid-template-columns:1fr;gap:19px}#forge .forge-loadout{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}#forge .forge-part{padding:9px 8px 9px 9px}#forge .forge-part:before{display:none}#forge .forge-part>span{font-size:10px}#forge select{font-size:12px;padding-left:5px}#forge .forge-preview-frame{grid-column:1/-1;min-height:168px;padding:6px}#forge #weapon-preview{max-width:165px}#forge .forge-preview-frame:before,#forge .forge-preview-frame:after{box-shadow:none}#forge .forge-weapon-name{font-size:17px}#forge .forge-traits{margin-bottom:12px}#forge .forge-stats{grid-template-columns:repeat(3,minmax(0,1fr));gap:5px}#forge .forge-stats>*{padding:7px 6px;min-height:62px}}
+@media(max-width:370px){#forge .forge-stats{grid-template-columns:repeat(2,minmax(0,1fr))}}

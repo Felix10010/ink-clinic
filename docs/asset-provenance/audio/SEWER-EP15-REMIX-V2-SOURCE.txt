@@ -1,0 +1,42 @@
+2026-11-30 · Sewer phase two — processed EP15 derivative v2
+
+Official source: 执此剑者 / 塞壬唱片-MSR, 明日方舟OST5.
+Official page: http[local source path omitted]
+Official metadata: http[local source path omitted]
+Source: approved opening-loop candidate ink-sewer-ep15-loop-v1.wav.
+Original source range 1.354708–28.783271 seconds.
+
+USER CHANGE: first phase now uses the ordinary combat track. Do not mix that
+second BGM into this score. Retain only quiet actual scene effects separately.
+
+ACTUAL DERIVATIVE PROCESSING
+- 0.97 speed resampling (0.9699997790 actual), -0.5273 semitones.
+- 64 Hz high-pass; 5600 Hz low-pass; 3100 Hz broad -4.5 dB dip (Q .86).
+- Short dark stereo early reflections at 27 / 49 / 83 ms, gains .055 / .035 / .024.
+- Four low structural contacts and eight soft metal resonant accents on the
+  existing 64-beat grid, original synthesis. No fake monster footfalls or hiss
+  added to the music. Accent peak 0.008818; RMS 0.00039714.
+- Fixed .94 headroom after processing. No new master fade or inserted silence.
+- Filters run through two preceding periods; all resonances and reflection
+  tails wrap around the circular buffer. The source's existing 60 ms seam
+  remains; no additional seam/extra musical time is introduced.
+
+RUNTIME
+ink-sewer-ep15-remix-v2.wav
+28.276875000 s, stereo 48 kHz PCM16; peak 0.871593, RMS 0.157369.
+Suggested MusicDirector gain .035, then normal impact ducking. Flare is not
+baked into runtime music and must remain a separately controlled scene sound.
+
+AUDITION ONLY
+ink-sewer-phase2-remix-preview-v2.wav, 16 s, processed score plus .035 of the existing flare hiss.
+Only the audition has 25 ms start / 100 ms end fades. No ordinary-combat BGM
+is mixed in. Never use an audition WAV as a whole action sound or runtime loop.
+
+ATTRIBUTION
+This is an edited official MSR / Hypergryph recording with small new original
+accent additions. EQ, resampling and added effects do not make the underlying
+composition original and do not grant distribution or competition rights.
+No claim of a newly licensed or project-original soundtrack is made.
+
+Generator: work/prepare_ep15_sewer_remix.mjs
+Exact processing, frame count and SHA-256: SEWER-EP15-REMIX-V2-SOURCE.json.

@@ -1,0 +1,16 @@
+2026-11-30 · Built-in image_gen, imagegen skill, new transparent raster asset.
+
+Runtime asset: assets/boss/npc-vending-frames-v1.png
+Original output:
+[local source path omitted]
+
+Prompt:
+Use case: stylized-concept. Asset type: production-ready four-state NPC sprite sheet for a top-down pixel-art game. Draw ONE distinctive thick freestanding AUTOMATIC VENDING MACHINE repeated as exactly FOUR states in an evenly spaced 2-column by 2-row atlas. Same 3/4 elevated front-facing camera, identical chassis dimensions, exact same footprint and bottom baseline in all four cells, generous transparent padding; no part may cross its cell. The machine is an upright sturdy cabinet approximately twice as tall as it is wide, dark navy metal chassis, ivory-grey armor plates, small orange corner bumpers, soft cyan-green screen without readable text, a glass merchandise cabinet with several tiny green circuit chips and small weapon parts on neat shelves, physical selection buttons, brass coin slot, a lower delivery hatch, and a small side recycling intake. NOT anthropomorphic: no face, eyes, head, arms, legs, hat, human silhouette or creature. It must look like a self-service trading machine that sells equipment, not an enemy robot in disguise. State order left to right then next row: 1 idle, screen softly lit, delivery hatch shut; 2 selected merchandise shelf cyan light brightly active, still same closed chassis; 3 delivery hatch physically open, one small chip tray presented, warm interior light; 4 recycling intake physically open with small orange working indicator and a partly inserted dull spare part, no arms. Carefully painted chunky pixel clusters, hard stepped outlines as if each sprite originally drawn at around 80 by 112 game pixels and magnified nearest-neighbor. Limited navy, muted teal, ivory and orange palette, readable at 100 game pixels tall. No soft gradients, no vector shapes, no photo realism. No environment, counter, floor, ground pedestal, cast shadow or backdrop, genuine transparent alpha. No words, letters, numbers, labels, logos, UI panels, grid lines or borders.
+
+Integration:
+npc-vending-art.js preloads the 2x2 atlas and uses the union of all four alpha
+rectangles as one shared source rectangle. Runtime height is 100 game pixels;
+npc.x is the cabinet centre, npc.y its ground baseline. No added vector body,
+hat or counter is needed. active=true selects the illuminated state. Optional
+npc.vendingState='dispense'/'recycle' plus vendingStarted or vendingAt play the
+two short machine-action poses; absent a timestamp they remain held for review.

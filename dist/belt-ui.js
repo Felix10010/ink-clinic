@@ -1,0 +1,16 @@
+import {CREATIONS,weaponAtSlot} from './loadout.js';
+import {RARITIES} from './gear.js';
+import {drawInkWall,drawInkSpike,drawInkBomb,drawInkTurret} from './creation-art.js';
+export function mountBeltUI({profile,world,onSwitch,onCreation,onPanel}){
+ const link=document.createElement('link');link.rel='stylesheet';link.href=new URL('belt-ui.css',import.meta.url).href;document.head.append(link);
+ const belt=document.createElement('div');belt.id='weapon-belt';belt.setAttribute('aria-label','携带武器');document.getElementById('hud').append(belt);
+ const cards=[0,1].map(index=>{const b=document.createElement('button');b.type='button';b.className='belt-weapon';b.dataset.slot=index;b.innerHTML=`<kbd>${index+1}</kbd><img alt=""><span></span>`;b.onclick=()=>onSwitch(index);belt.append(b);return b;});
+ const tools=document.createElement('div');tools.id='creation-belt';tools.setAttribute('aria-label','墨水造物');document.getElementById('hud').append(tools);
+ const drawers=[drawInkWall,drawInkSpike,drawInkBomb,drawInkTurret];
+ const toolCards=CREATIONS.map((item,i)=>{const b=document.createElement('button');b.type='button';b.dataset.creationTool=item.id;b.title=item.name;b.setAttribute('aria-label',item.name);const c=document.createElement('canvas');c.width=40;c.height=38;const ctx=c.getContext('2d');ctx.save();ctx.translate(20,28);drawers[i](ctx,{x:0,y:0,life:i===0?21:24,fuse:2,angle:-Math.PI/4},0);ctx.restore();const cost=document.createElement('small');cost.textContent=item.cost;b.append(c,cost);b.onclick=()=>onCreation(item.id);tools.append(b);return b;});
+ const label=document.createElement('label');label.className='equip-mount';label.textContent='携带位置';const select=document.createElement('select');select.id='equip-slot';for(const i of [0,1]){const o=document.createElement('option');o.value=i;o.textContent='武器 '+(i+1);select.append(o);}label.append(select);document.getElementById('equip-forge').before(label);
+ const pause=document.getElementById('pause-menu'),actions=document.createElement('div');actions.className='pause-equipment';for(const [id,name]of [['forge','现场锻造'],['storage','更换携带武器'],['inventory','芯片背包']]){const b=document.createElement('button');b.type='button';b.textContent=name;b.onclick=()=>{pause.close();onPanel(id);};actions.append(b);}pause.append(actions);
+ let signature='';
+ function render(){const p=profile(),w=world(),next=JSON.stringify([p.activeWeaponSlot,...[0,1].map(i=>{const item=weaponAtSlot(p,i);return [item?.uid,item?.image,item?.quality,item?.name];}),w?.creationMode]);if(next===signature)return;signature=next;cards.forEach((card,i)=>{const item=weaponAtSlot(p,i),active=p.activeWeaponSlot===i;card.classList.toggle('active',active);card.setAttribute('aria-pressed',String(active));card.style.setProperty('--rarity',RARITIES[item?.quality??0].color);card.querySelector('span').textContent=item?.name||'空置';const img=card.querySelector('img');img.hidden=!item?.image;if(item?.image)img.src=item.image;});toolCards.forEach((card,i)=>{const active=w?.creationMode===CREATIONS[i].id;card.classList.toggle('active',active);card.setAttribute('aria-pressed',String(active));});}
+ return {render,targetSlot:()=>Number(select.value)===1?1:0,selectTarget(index){select.value=index===1?'1':'0';},destroy(){belt.remove();tools.remove();link.remove();label.remove();actions.remove();}};
+}

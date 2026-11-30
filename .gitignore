@@ -1,0 +1,15 @@
+node_modules/
+site/
+.env
+.env.*
+!.env.example
+.DS_Store
+Thumbs.db
+*.log
+*.zip
+.cache/
+coverage/
+playwright-report/
+test-results/
+.codex/
+.qoder/session*/

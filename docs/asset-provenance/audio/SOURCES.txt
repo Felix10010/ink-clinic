@@ -1,0 +1,8 @@
+Kenney, CC0 1.0
+RPG Audio: http[local source path omitted]
+下载镜像: http[local source path omitted]
+文件: knifeSlice, knifeSlice2, chop, metalClick, metalLatch, drawKnife1
+Sci-fi Sounds: http[local source path omitted]
+文件: computerNoise_000, explosionCrunch_000, forceField_000, impactMetal_000, laserRetro_000, laserSmall_000, slime_000, thrusterFire_000
+授权: LICENSE-RPG.txt / LICENSE-Kenney.txt
+像素武器为本项目原创代码绘制，非从第三方作品提取。

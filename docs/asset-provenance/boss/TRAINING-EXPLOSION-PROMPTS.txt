@@ -1,0 +1,11 @@
+生成方式：内置 imagegen，透明PNG；2026-11-30。
+
+clinic-training-terminal-v1.png
+原图：exec-f59a496a-92f0-47a2-b200-a14542e5d354.png
+Prompt: Transparent pixel-art furniture spritesheet, exactly two horizontal cells of the same squat teal and brass CRT combat training cabinet. Cream rim, amber hazard corners, physical controls, small side training arm. Idle cold turquoise target screen; active warm amber screen and raised arm. Three-quarter top-down roguelike perspective, crisp square pixel clusters, consistent geometry and baseline, transparent margins, no text, no scene.
+用途：初始诊所的实体训练终端，靠近按E进入14项操作教学。
+
+factory-explosion-frames-v1.png
+原图：exec-ad125ce1-a36c-463f-9baf-23ba8ce1c3c5.png
+Prompt: Transparent pixel-art explosion animation spritesheet with exactly eight equal cells, four columns and two rows. Small localized mech armor ignition, bright pale core, orange flame expansion, flying dark debris, then charcoal smoke that dissipates. Crisp limited-palette pixels, identical cell centers and generous transparent margins; no text, no scene.
+用途：部位破坏、机甲白幕前局部爆炸、火箭命中。

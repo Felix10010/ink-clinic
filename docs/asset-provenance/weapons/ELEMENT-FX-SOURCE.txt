@@ -1,0 +1,17 @@
+Weapon element animation / original pixel art
+
+Authoring source: dist/element-fx.js
+The fire effect contains eight hand-drawn raster cels; electricity, hacking and
+impact sparks each contain four raster cels. Cells are defined as palette-indexed
+pixel rows and cached as native-resolution bitmap frames. Rendering uses nearest
+neighbour sampling. No assets from other games are included in these effects.
+
+Fire: warm flame tongues on the attached head, projectile embers, impact ignition,
+and burning enemies. Electricity: stepped arcs, gold-white projectile sparks and
+charge/discharge sparks. Hacking: green data brackets and broken packet trails,
+shown on machine targets with hack progress. Physical: neutral edge glints and
+material-appropriate sparks. Sword trails, hammer waves, muzzle flashes and rocket
+explosion overtones use the effective element of the weapon that produced them.
+
+Attack animation, base damage and timing still come from the same weapon parts.
+The optional forge effectOverride field changes only the effective element.

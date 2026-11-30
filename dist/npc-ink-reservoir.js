@@ -1,0 +1,4 @@
+export const NPC_INK_RESERVOIR_ASSET='assets/boss/npc-ink-reservoir-v1.png';
+let image=null,prepared=null;
+export function preloadInkReservoirArt(){if(prepared)return prepared;prepared=new Promise((resolve,reject)=>{const im=new Image(),timer=setTimeout(()=>reject(Error('墨水罐素材读取超时')),15000);im.onload=()=>{clearTimeout(timer);image=im;resolve(im);};im.onerror=()=>{clearTimeout(timer);reject(Error('墨水罐素材读取失败'));};im.src=NPC_INK_RESERVOIR_ASSET;}).catch(error=>{prepared=null;throw error;});return prepared;}
+export function drawInkReservoir(c,reservoir,time=0){if(!image||!reservoir)return false;const age=time-(reservoir.usedAt??-Infinity),index=reservoir.used?(age<.2?1:age<.65?2:3):0,cw=image.naturalWidth/2,ch=image.naturalHeight/2,height=76,width=height*cw/ch;c.save();c.imageSmoothingEnabled=false;c.drawImage(image,index%2*cw,Math.floor(index/2)*ch,cw,ch,Math.round(reservoir.x-width/2),Math.round(reservoir.y-height),width,height);c.restore();return true;}

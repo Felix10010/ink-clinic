@@ -1,0 +1,4 @@
+Built-in image_gen, 2026-11-30. Runtime asset npc-ink-reservoir-v1.png.
+Source: [local source path omitted]
+Prompt: Production pixel-art game prop sprite sheet, 2 columns by 2 rows, four animation states of the same black ink healing reservoir, transparent background. Same object size, view, center and bottom baseline. Squat cylindrical medical ink tank, black-blue glass with black ink, chunky dark steel cage, copper/brass valve on right, dispensing spout and flexible hose. About 64x76 logical pixels, crisp nearest-neighbor clusters matching ink creature. States: full shut; valve open/dim teal fittings; flow through hose/draining; empty used tank/dark level window. Same silhouette. No character, face, hands, writing, labels, UI, grids, floor backdrop or painterly gradients. Real transparent alpha.
+Draw at 76px high. Each NPC room supplies one full-health interaction; used tank remains visible and empty.
